@@ -1,6 +1,792 @@
 {
-  "generated_at": "2026-11-27T20:45:24-03:00",
+  "generated_at": "2026-11-29T00:46:32-03:00",
   "opportunities": [
+    {
+      "id": "educacao-uesc-mestrado-quimica-2026",
+      "category": "educacao",
+      "title": "UESC abre inscrições para o Mestrado em Química",
+      "short_description": "A Universidade Estadual de Santa Cruz (UESC) está com inscrições abertas para o mestrado em Química, com prazo final em 30 de novembro de 2026. O edital completo está na página de publicações da universidade.",
+      "deadline": "30/11/2026",
+      "deadline_date": "2026-11-30",
+      "official_link": "https://www2.uesc.br/publicacoes/editais#4848",
+      "source_name": "UESC - Mestrado em Química",
+      "location": "Ilhéus, BA (UESC)",
+      "state": "BA",
+      "city": "Ilhéus",
+      "tags": [
+        "educacao",
+        "mestrado",
+        "pos-graduacao",
+        "uesc",
+        "quimica"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "MESTRADO EM QUÍMICA",
+      "social_subtitle": "UESC · até 30/11",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "mestrado"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-uerj-especialidade-medica-estrangeiro-2027",
+      "category": "educacao",
+      "title": "UERJ divulga edital de Especialidade Médica para estrangeiros 2027",
+      "short_description": "A UERJ publicou o edital do Programa de Especialidade Médica para Estrangeiros 2027, com inscrições de 4 a 8 de janeiro de 2027. O edital e o cronograma estão na página oficial da universidade.",
+      "deadline": "08/01/2027",
+      "deadline_date": "2027-01-08",
+      "official_link": "https://www.uerj.br/agenda/fcm-divulga-edital-do-programa-de-especialidade-medica-para-estrangeiro-2027/",
+      "source_name": "UERJ - Especialidade Médica para Estrangeiros 2027",
+      "location": "Rio de Janeiro, RJ (UERJ)",
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "tags": [
+        "educacao",
+        "pos-graduacao",
+        "medicina",
+        "uerj",
+        "residencia"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "ESPECIALIDADE MÉDICA",
+      "social_subtitle": "UERJ · 04 a 08/01",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "pos-graduacao"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "cultura-secult-ce-oficina-escrita-jovens",
+      "category": "cultura",
+      "title": "Secult-CE abre oficina de escrita para jovens de 13 a 16 anos",
+      "short_description": "A Secult-CE está com inscrições abertas para uma oficina de escrita voltada a jovens de 13 a 16 anos. Datas, vagas e o formulário de inscrição estão na página oficial da secretaria.",
+      "deadline": null,
+      "deadline_date": null,
+      "official_link": "https://www.ce.gov.br/secult/2026/11/26/inscricoes-abertas-para-oficina-de-escrita-voltada-para-jovens-de-13-a-16-anos/",
+      "source_name": "Secult-CE - Oficina de escrita para jovens",
+      "location": "Ceará (Secult-CE)",
+      "state": "CE",
+      "city": "",
+      "tags": [
+        "cultura",
+        "oficina",
+        "escrita",
+        "jovens",
+        "secult-ce"
+      ],
+      "social_label": "CULTURA",
+      "social_keyword": "OFICINA DE ESCRITA",
+      "social_subtitle": "Jovens de 13 a 16 anos",
+      "kw": [
+        "oportunidade",
+        "cultura",
+        "oficina",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Livre"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "cultura-secult-ce-feira-literaria-itapipoca",
+      "category": "cultura",
+      "title": "Secult-CE abre inscrições para a Feira Literária do Ceará em Itapipoca",
+      "short_description": "A Secretaria da Cultura do Ceará (Secult-CE) abriu inscrições para a Feira Literária do Ceará na edição de Itapipoca. Prazos, critérios de participação e o formulário estão na página oficial da Secult.",
+      "deadline": null,
+      "deadline_date": null,
+      "official_link": "https://www.ce.gov.br/secult/2026/11/23/feira-literaria-do-ceara-abre-inscricoes-para-edicao-em-itapipoca/",
+      "source_name": "Secult-CE - Feira Literária do Ceará (Itapipoca)",
+      "location": "Itapipoca, CE",
+      "state": "CE",
+      "city": "Itapipoca",
+      "tags": [
+        "cultura",
+        "literatura",
+        "feira-literaria",
+        "secult-ce",
+        "itapipoca"
+      ],
+      "social_label": "CULTURA",
+      "social_keyword": "FEIRA LITERÁRIA",
+      "social_subtitle": "Inscrições abertas",
+      "kw": [
+        "oportunidade",
+        "cultura",
+        "inscricoes",
+        "literatura"
+      ],
+      "nivel": [
+        "Livre"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "trabalho-sead-ma-concurso-2026",
+      "category": "trabalho",
+      "title": "SEAD-MA abre concurso com 2.317 vagas em secretarias estaduais",
+      "short_description": "A Secretaria de Estado da Administração do Maranhão (SEAD-MA) abriu concurso público com 2.317 vagas em diversas secretarias, com salários de até R$ 14.950,78. As inscrições vão de 14 de dezembro de 2026 a 29 de janeiro de 2027, pelo site da FCC.",
+      "deadline": "29/01/2027",
+      "deadline_date": "2027-01-29",
+      "official_link": "https://www.sead.ma.gov.br/",
+      "source_name": "SEAD-MA - Concurso Público 2026 (FCC)",
+      "location": "Maranhão (SEAD-MA)",
+      "state": "MA",
+      "city": "",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "sead-ma",
+        "fcc",
+        "maranhao"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "2.317 VAGAS",
+      "social_subtitle": "Maranhão · 14/12 a 29/01",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "concurso",
+        "emprego"
+      ],
+      "nivel": [
+        "Médio",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "trabalho-marituba-pa-guarda-civil-2026",
+      "category": "trabalho",
+      "title": "Marituba (PA) reabre inscrições para 60 vagas de Guarda Civil Municipal",
+      "short_description": "A Prefeitura de Marituba (PA) reabriu as inscrições do concurso público para 60 vagas de Guarda Civil Municipal, com exigência de ensino médio e salário de R$ 1.800,00. As inscrições vão até 8 de dezembro de 2026, pelo site do CETAP.",
+      "deadline": "08/12/2026",
+      "deadline_date": "2026-12-08",
+      "official_link": "https://www.marituba.pa.gov.br/",
+      "source_name": "Prefeitura de Marituba - Guarda Civil Municipal 2026 (CETAP)",
+      "location": "Marituba, PA",
+      "state": "PA",
+      "city": "Marituba",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "guarda-municipal",
+        "marituba",
+        "cetap"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "60 VAGAS",
+      "social_subtitle": "Marituba/PA · até 08/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "concurso",
+        "seguranca"
+      ],
+      "nivel": [
+        "Médio"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-ifrn-tecnologia-agroecologia-2026-2",
+      "category": "educacao",
+      "title": "IFRN abre seleção para o Curso Superior de Tecnologia em Agroecologia 2026.2",
+      "short_description": "O IFRN está com seleção aberta para o Curso Superior de Tecnologia em Agroecologia, na modalidade semipresencial, oferta 2026.2. As inscrições vão até 4 de dezembro de 2026.",
+      "deadline": "04/12/2026",
+      "deadline_date": "2026-12-04",
+      "official_link": "https://portal.ifrn.edu.br/campus/reitoria/processo-seletivos-estude-no-ifrn/curso-superior-em-tecnologia-em-agroecologia-20262/",
+      "source_name": "IFRN - Tecnologia em Agroecologia 2026.2",
+      "location": "Rio Grande do Norte (IFRN)",
+      "state": "RN",
+      "city": "",
+      "tags": [
+        "educacao",
+        "graduacao",
+        "agroecologia",
+        "ifrn",
+        "semipresencial"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "TECNOLOGIA EM AGROECOLOGIA",
+      "social_subtitle": "IFRN · até 04/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "graduacao"
+      ],
+      "nivel": [
+        "Superior"
+      ],
+      "mod": [
+        "Semipresencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-ifrn-reingresso-2027",
+      "category": "educacao",
+      "title": "IFRN abre reingresso 2027 para alunos que interromperam o curso",
+      "short_description": "O IFRN abriu o processo de reingresso 2027, destinado a estudantes que trancaram ou abandonaram cursos da instituição e querem retomar os estudos. As inscrições vão até 7 de dezembro de 2026.",
+      "deadline": "07/12/2026",
+      "deadline_date": "2026-12-07",
+      "official_link": "https://portal.ifrn.edu.br/campus/reitoria/processo-seletivos-estude-no-ifrn/reingresso-2027/",
+      "source_name": "IFRN - Reingresso 2027",
+      "location": "Rio Grande do Norte (IFRN)",
+      "state": "RN",
+      "city": "",
+      "tags": [
+        "educacao",
+        "reingresso",
+        "ifrn",
+        "2027"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "REINGRESSO 2027",
+      "social_subtitle": "IFRN · até 07/12",
+      "kw": [
+        "oportunidade",
+        "inscricoes",
+        "reingresso"
+      ],
+      "nivel": [
+        "Técnico",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-ifce-pgta-mestrado-tecnologia-2027",
+      "category": "educacao",
+      "title": "IFCE seleciona para o Mestrado Acadêmico em Tecnologia (PGTA) em Limoeiro do Norte",
+      "short_description": "O campus Limoeiro do Norte do IFCE está com seleção aberta para o Mestrado Acadêmico em Tecnologia (PGTA), com entrada em 2027. As inscrições vão até 5 de dezembro de 2026.",
+      "deadline": "05/12/2026",
+      "deadline_date": "2026-12-05",
+      "official_link": "https://ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/selecao-pgta-2027/",
+      "source_name": "IFCE - Mestrado Acadêmico em Tecnologia (PGTA) 2027",
+      "location": "Limoeiro do Norte, CE (IFCE)",
+      "state": "CE",
+      "city": "Limoeiro do Norte",
+      "tags": [
+        "educacao",
+        "mestrado",
+        "pos-graduacao",
+        "ifce",
+        "tecnologia"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "MESTRADO EM TECNOLOGIA",
+      "social_subtitle": "IFCE · até 05/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "mestrado"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-ifce-doutorado-ensino-renoen-2027-1",
+      "category": "educacao",
+      "title": "IFCE seleciona para o Doutorado em Ensino (RenoEN) turma 2027.1",
+      "short_description": "O IFCE campus Fortaleza está com seleção aberta para o Doutorado em Ensino da Rede Nordeste de Ensino (RenoEN), turma 2027.1. As inscrições vão até 11 de dezembro de 2026.",
+      "deadline": "11/12/2026",
+      "deadline_date": "2026-12-11",
+      "official_link": "https://ifce.edu.br/campus/fortaleza/estude-no-ifce/selecao-doutorado-em-ensino-renoen-turma20271/",
+      "source_name": "IFCE - Doutorado em Ensino (RenoEN) 2027.1",
+      "location": "Fortaleza, CE (IFCE)",
+      "state": "CE",
+      "city": "Fortaleza",
+      "tags": [
+        "educacao",
+        "doutorado",
+        "pos-graduacao",
+        "ifce",
+        "ensino"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "DOUTORADO EM ENSINO",
+      "social_subtitle": "RenoEN · até 11/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "doutorado"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-ifce-cursos-tecnicos-integrados-2027-1",
+      "category": "educacao",
+      "title": "IFCE abre processo seletivo 2027.1 para cursos técnicos integrados em Fortaleza",
+      "short_description": "O IFCE abriu o processo seletivo 2027.1 para os cursos técnicos presenciais integrados do campus Fortaleza, pelo Edital nº 17/2026. As inscrições terminam em 30 de novembro de 2026.",
+      "deadline": "30/11/2026",
+      "deadline_date": "2026-11-30",
+      "official_link": "https://ifce.edu.br/campus/fortaleza/estude-no-ifce/selecao20271-cursostecnicospresenciaisintegrados-edital172026/",
+      "source_name": "IFCE - Cursos técnicos integrados 2027.1 (Fortaleza)",
+      "location": "Fortaleza, CE (IFCE)",
+      "state": "CE",
+      "city": "Fortaleza",
+      "tags": [
+        "educacao",
+        "tecnico",
+        "ifce",
+        "processo-seletivo",
+        "2027"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "CURSOS TÉCNICOS",
+      "social_subtitle": "IFCE Fortaleza · até 30/11",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "tecnico"
+      ],
+      "nivel": [
+        "Técnico"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "educacao-ifce-especializacao-gestao-controle-ambiental-2027",
+      "category": "educacao",
+      "title": "IFCE abre especialização em Gestão e Controle Ambiental em Limoeiro do Norte",
+      "short_description": "O IFCE campus Limoeiro do Norte abriu seleção para a especialização em Gestão e Controle Ambiental, turma 2027. As inscrições seguem até 19 de janeiro de 2027.",
+      "deadline": "19/01/2027",
+      "deadline_date": "2027-01-19",
+      "official_link": "https://ifce.edu.br/campus/limoeirodonorte/estude-no-ifce/limoeiro-do-norte-selecao-especializacao-gestao-e-controle-ambiental-turma-2027/",
+      "source_name": "IFCE - Especialização em Gestão e Controle Ambiental 2027",
+      "location": "Limoeiro do Norte, CE (IFCE)",
+      "state": "CE",
+      "city": "Limoeiro do Norte",
+      "tags": [
+        "educacao",
+        "especializacao",
+        "pos-graduacao",
+        "ifce",
+        "meio-ambiente"
+      ],
+      "social_label": "EDUCAÇÃO",
+      "social_keyword": "GESTÃO AMBIENTAL",
+      "social_subtitle": "Especialização · até 19/01",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "inscricoes",
+        "especializacao"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "trabalho-ibge-recenseador-censo-agropecuario-2026",
+      "category": "trabalho",
+      "title": "IBGE abre processo seletivo com 27.279 vagas de recenseador",
+      "short_description": "O IBGE abriu processo seletivo simplificado com 27.279 vagas temporárias de recenseador para o 12º Censo Agropecuário, com ganhos de até R$ 4.370,00 e auxílio-alimentação. As inscrições vão até 30 de novembro de 2026, pelo site da Fundação Cesgranrio.",
+      "deadline": "30/11/2026",
+      "deadline_date": "2026-11-30",
+      "official_link": "https://www.ibge.gov.br/",
+      "source_name": "IBGE - Processo Seletivo Recenseador 2026",
+      "location": "Nacional (IBGE)",
+      "state": "",
+      "city": "",
+      "tags": [
+        "trabalho",
+        "processo-seletivo",
+        "ibge",
+        "recenseador",
+        "censo-agropecuario"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "27.279 VAGAS",
+      "social_subtitle": "IBGE · até 30/11",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "emprego",
+        "processo-seletivo"
+      ],
+      "nivel": [
+        "Fundamental"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "trabalho-engenheiro-coelho-sp-concurso-2026",
+      "category": "trabalho",
+      "title": "Engenheiro Coelho (SP) abre concurso público com 81 vagas",
+      "short_description": "A Prefeitura de Engenheiro Coelho (SP) abriu concurso público com 81 vagas no Edital 01/2026, organizado pela Avança SP. As inscrições vão até 28 de dezembro de 2026.",
+      "deadline": "28/12/2026",
+      "deadline_date": "2026-12-28",
+      "official_link": "https://www.avancasp.org.br/informacoes/295/",
+      "source_name": "Prefeitura de Engenheiro Coelho - Concurso 01/2026 (Avança SP)",
+      "location": "Engenheiro Coelho, SP",
+      "state": "SP",
+      "city": "Engenheiro Coelho",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "engenheiro-coelho",
+        "avanca-sp"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "81 VAGAS",
+      "social_subtitle": "Eng. Coelho/SP · até 28/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "concurso",
+        "emprego"
+      ],
+      "nivel": [
+        "Médio",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "esportes-corrida-eco-litoral-guriri-2027",
+      "category": "esportes",
+      "title": "Corrida Eco Litoral Guriri 2027 abre inscrições com percursos de 5 km e 10 km",
+      "short_description": "A Corrida Eco Litoral Guriri 2027 será realizada em 30 de janeiro de 2027, às 16h, no Centro Tamar, em Guriri (São Mateus, ES), com percursos de 5 km e 10 km e limite de 600 participantes. As inscrições estão abertas a partir de R$ 80,00, com lotes até 26 de janeiro de 2027.",
+      "deadline": "26/01/2027",
+      "deadline_date": "2027-01-26",
+      "official_link": "https://suainscricao.com/evento/1642",
+      "source_name": "Corrida Eco Litoral Guriri 2027",
+      "location": "Guriri, São Mateus, ES",
+      "state": "ES",
+      "city": "São Mateus",
+      "tags": [
+        "esportes",
+        "corrida-de-rua",
+        "5km",
+        "10km",
+        "espirito-santo"
+      ],
+      "social_label": "ESPORTES",
+      "social_keyword": "CORRIDA 5K E 10K",
+      "social_subtitle": "Guriri/ES · 30/01/2027",
+      "kw": [
+        "oportunidade",
+        "corrida",
+        "inscricoes",
+        "esporte"
+      ],
+      "nivel": [
+        "Livre"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "trabalho-contagem-mg-concurso-2026",
+      "category": "trabalho",
+      "title": "Contagem (MG) prorroga concurso com 269 vagas para 3 de dezembro",
+      "short_description": "A Prefeitura de Contagem (MG) prorrogou para 3 de dezembro de 2026 as inscrições do concurso público com 269 vagas de níveis médio, técnico e superior, organizado pelo IBGP, com salários de até R$ 13.305,57.",
+      "deadline": "03/12/2026",
+      "deadline_date": "2026-12-03",
+      "official_link": "https://www.contagem.mg.gov.br/",
+      "source_name": "Prefeitura de Contagem - Concurso Público 2026 (IBGP)",
+      "location": "Contagem, MG",
+      "state": "MG",
+      "city": "Contagem",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "contagem",
+        "ibgp",
+        "minas-gerais"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "269 VAGAS",
+      "social_subtitle": "Contagem/MG · até 03/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "concurso",
+        "emprego"
+      ],
+      "nivel": [
+        "Médio",
+        "Técnico",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
+    {
+      "id": "trabalho-cetesb-sp-concurso-2026",
+      "category": "trabalho",
+      "title": "CETESB abre concurso com 107 vagas e salários de até R$ 8.971,98",
+      "short_description": "A CETESB abriu dois editais de concurso público com 107 vagas de níveis médio, técnico e superior, com salários iniciais de até R$ 8.971,98. As inscrições vão até 14 de dezembro de 2026, pelo site da FCC.",
+      "deadline": "14/12/2026",
+      "deadline_date": "2026-12-14",
+      "official_link": "https://cetesb.sp.gov.br/",
+      "source_name": "CETESB - Concurso Público 2026 (FCC)",
+      "location": "São Paulo, SP (CETESB)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "cetesb",
+        "fcc",
+        "meio-ambiente"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "107 VAGAS",
+      "social_subtitle": "CETESB · até 14/12",
+      "kw": [
+        "oportunidade",
+        "vagas",
+        "concurso",
+        "emprego"
+      ],
+      "nivel": [
+        "Médio",
+        "Técnico",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "source_type": "primary",
+      "reliability_level": "A",
+      "published_date": "2026-11-28",
+      "first_seen_date": "2026-11-28",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T00:46:32-03:00",
+      "updated_at": "2026-11-29T00:46:32-03:00",
+      "verified_at": "2026-11-29T00:46:32-03:00"
+    },
     {
       "id": "educacao-ufu-especializacao-ciencia-dados-aplicada",
       "category": "educacao",
@@ -42,7 +828,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -86,7 +872,7 @@
       "mod": [],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -134,7 +920,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -180,7 +966,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -226,7 +1012,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -273,7 +1059,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -319,7 +1105,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -365,7 +1151,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -411,7 +1197,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -456,7 +1242,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -504,7 +1290,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -550,7 +1336,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -589,7 +1375,7 @@
         "concurso"
       ],
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T09:15:16-03:00",
       "updated_at": "2026-11-27T09:15:16-03:00",
       "verified_at": "2026-11-27T09:15:16-03:00"
@@ -634,7 +1420,7 @@
         "Ensino Médio"
       ],
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-27T09:15:16-03:00",
       "updated_at": "2026-11-27T09:15:16-03:00",
       "verified_at": "2026-11-27T09:15:16-03:00"
@@ -676,7 +1462,7 @@
         "Extensão"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -717,7 +1503,7 @@
         "Graduação"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -759,7 +1545,7 @@
         "Pós-graduação"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -805,7 +1591,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -850,7 +1636,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -895,7 +1681,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -937,7 +1723,7 @@
         "Extensão"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -979,7 +1765,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -1022,7 +1808,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -1063,7 +1849,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -1104,7 +1890,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -1146,7 +1932,7 @@
         "Pós-graduação"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -1187,52 +1973,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-26T23:50:59-03:00",
-      "updated_at": "2026-11-26T23:50:59-03:00",
-      "verified_at": "2026-11-26T23:50:59-03:00"
-    },
-    {
-      "id": "trabalho-ceara-black-friday-empregos-8-mil-vagas-2026",
-      "category": "trabalho",
-      "title": "Ceará promove feirão de empregos com 8 mil vagas em Fortaleza",
-      "short_description": "O Governo do Ceará realiza nesta sexta-feira, 27 de novembro de 2026, a partir das 8h, na Praça José de Alencar, no Centro de Fortaleza, o serviço Black Friday de Empregos, com 8 mil vagas de emprego e atendimento a candidatos. Para participar, é preciso levar documentos de RG, CPF e currículo atualizado.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://www.ce.gov.br/2026/11/26/governo-do-ceara-realiza-grande-feirao-de-empregos-com-8-mil-vagas-nesta-sexta-feira-27/",
-      "source_name": "Governo do Estado do Ceará - Black Friday de Empregos",
-      "location": "Fortaleza, CE (Praça José de Alencar)",
-      "state": "CE",
-      "city": "Fortaleza",
-      "tags": [
-        "trabalho",
-        "feirao-de-empregos",
-        "empregos",
-        "ceara",
-        "fortaleza"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-26",
-      "social_label": "TRABALHO",
-      "social_keyword": "FEIRÃO DE EMPREGOS",
-      "social_subtitle": "8 mil vagas em 27/11",
-      "kw": [
-        "vaga",
-        "empregos",
-        "evento"
-      ],
-      "tipo": [
-        "Feirão de empregos"
-      ],
-      "area": [
-        "Diversas áreas"
-      ],
-      "is_free": true,
-      "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -1274,7 +2015,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1316,7 +2057,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1354,7 +2095,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1399,7 +2140,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1444,7 +2185,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1489,7 +2230,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1527,7 +2268,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1572,7 +2313,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1610,7 +2351,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1648,7 +2389,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -1686,48 +2427,10 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
-    },
-    {
-      "id": "cultura-ufrb-forum-pro-igualdade-racial-reconcavo-2026",
-      "category": "cultura",
-      "title": "UFRB abre inscrições para o Fórum Pró-Igualdade Racial do Recôncavo",
-      "short_description": "A UFRB está com inscrições abertas para o Fórum Pró-Igualdade Racial e Inclusão Social do Recôncavo 2026, que ocorre de 4 a 27 de novembro nos campi da universidade, em Cruz das Almas e região. A programação reúne mesas, oficinas e atividades culturais, e as inscrições são feitas pelo site oficial do evento.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://ufrb.edu.br/propaae/forum2026",
-      "source_name": "UFRB - Fórum Pró-Igualdade Racial e Inclusão Social do Recôncavo 2026",
-      "location": "Cruz das Almas, BA (campi da UFRB)",
-      "state": "BA",
-      "city": "Cruz das Almas",
-      "tags": [
-        "cultura",
-        "forum",
-        "igualdade-racial",
-        "ufrb"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-23",
-      "social_label": "CULTURA",
-      "social_keyword": "UFRB",
-      "social_subtitle": "Fórum até 27/11",
-      "kw": [
-        "oportunidade",
-        "inscricoes",
-        "evento"
-      ],
-      "is_free": true,
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-23T18:00:24-03:00",
-      "updated_at": "2026-11-23T18:00:24-03:00",
-      "verified_at": "2026-11-23T18:00:24-03:00"
     },
     {
       "id": "cultura-ufpr-mba-producao-musical-experiencia-sonora-2027",
@@ -1766,51 +2469,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-23T18:00:24-03:00",
-      "updated_at": "2026-11-23T18:00:24-03:00",
-      "verified_at": "2026-11-23T18:00:24-03:00"
-    },
-    {
-      "id": "educacao-ufgd-vestibular-letras-libras-ead-2027",
-      "category": "educacao",
-      "title": "UFGD encerra em 27/11 as inscrições do Vestibular de Letras-Libras",
-      "short_description": "A UFGD encerra em 27 de novembro de 2026 as inscrições do Vestibular 2027 do curso de Licenciatura em Letras-Libras, ofertado na modalidade a distância. O edital, a retificação e as orientações de inscrição estão na página oficial do vestibular, que também informa as etapas e o cronograma da seleção.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://portal.ufgd.edu.br/vestibular/letras-libras-ead-licenciatura/psvsletras-libras-2027",
-      "source_name": "UFGD - Vestibular Letras-Libras EaD 2027",
-      "location": "Dourados, MS (EaD)",
-      "state": "MS",
-      "city": "Dourados",
-      "tags": [
-        "educacao",
-        "vestibular",
-        "libras",
-        "ead",
-        "ufgd"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-23",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "UFGD",
-      "social_subtitle": "Letras-Libras até 27/11",
-      "kw": [
-        "oportunidade",
-        "vagas",
-        "inscricoes"
-      ],
-      "nivel": [
-        "Graduação"
-      ],
-      "mod": [
-        "EAD"
-      ],
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -1857,7 +2516,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -1904,7 +2563,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -1947,7 +2606,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -1985,7 +2644,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -2030,7 +2689,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -2068,7 +2727,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -2110,7 +2769,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -2155,7 +2814,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2201,7 +2860,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2247,7 +2906,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2290,7 +2949,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2334,7 +2993,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2377,52 +3036,7 @@
         "Híbrido"
       ],
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-22T20:18:10-03:00",
-      "updated_at": "2026-11-22T20:18:10-03:00",
-      "verified_at": "2026-11-22T20:18:10-03:00"
-    },
-    {
-      "id": "educacao-ufpr-universidade-aberta-maturidade-210-vagas-2027",
-      "category": "educacao",
-      "title": "UFPR abre 210 vagas na Universidade Aberta da Maturidade",
-      "short_description": "A Universidade Aberta da Maturidade (UAM) da UFPR oferece 210 vagas para 2027 — 110 para novos participantes e 100 para quem já integrou o programa —, destinadas a pessoas com 60 anos ou mais. As inscrições, gratuitas, vão de 17 a 27/11/2026, e o resultado sai em 1º/12/2026.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://ufpr.br/universidade-aberta-da-maturidade-da-ufpr-oferta-210-vagas-para-atividades-em-2027/",
-      "source_name": "UFPR - Universidade Aberta da Maturidade (UAM)",
-      "location": "Curitiba, PR",
-      "state": "PR",
-      "city": "Curitiba",
-      "tags": [
-        "educacao",
-        "envelhecimento",
-        "extensao",
-        "gratuito"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-21",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "UFPR",
-      "social_subtitle": "210 vagas para pessoas 60+",
-      "kw": [
-        "oportunidade",
-        "vagas",
-        "inscricoes",
-        "gratuito"
-      ],
-      "nivel": [
-        "Livre"
-      ],
-      "mod": [
-        "Presencial"
-      ],
-      "is_free": true,
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2467,7 +3081,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2510,7 +3124,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2555,7 +3169,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2600,7 +3214,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2639,7 +3253,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2678,7 +3292,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2724,7 +3338,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2770,7 +3384,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -2808,7 +3422,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -2845,50 +3459,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-19T19:46:08-03:00",
-      "updated_at": "2026-11-19T19:46:08-03:00",
-      "verified_at": "2026-11-19T19:46:08-03:00"
-    },
-    {
-      "id": "cultura-uesc-especializacao-gestao-cultural-2027-2029",
-      "category": "cultura",
-      "title": "Uesc abre especialização em Gestão Cultural para a turma 2027-2029",
-      "short_description": "O Edital 179/2026 da Uesc abre a seleção da turma 2027-2029 da especialização em Gestão Cultural, com inscrições até 27/11/2026 por formulário eletrônico. O curso é presencial em Ilhéus e combina aulas de campo (imersão cultural), workshops e oficinas.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://www.uesc.br/especializacao/gestaocultural/index.php?item=conteudo_selecao.php",
-      "source_name": "Uesc - Especialização em Gestão Cultural (Edital 179/2026)",
-      "location": "Ilhéus, BA",
-      "state": "BA",
-      "city": "Ilhéus",
-      "tags": [
-        "cultura",
-        "especializacao",
-        "gestao-cultural",
-        "vagas"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-19",
-      "social_label": "CULTURA",
-      "social_keyword": "UESC",
-      "social_subtitle": "Especialização em Gestão Cultural",
-      "kw": [
-        "oportunidade",
-        "vagas",
-        "inscricoes"
-      ],
-      "nivel": [
-        "Pós-graduação"
-      ],
-      "mod": [
-        "Presencial"
-      ],
-      "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -2932,7 +3503,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -2976,7 +3547,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -3020,7 +3591,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -3063,7 +3634,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -3108,7 +3679,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -3151,7 +3722,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3194,7 +3765,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3237,7 +3808,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3277,50 +3848,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-19T00:12:44-03:00",
-      "updated_at": "2026-11-19T00:12:44-03:00",
-      "verified_at": "2026-11-19T00:12:44-03:00"
-    },
-    {
-      "id": "educacao-ufgd-vestibular-letras-libras-2027",
-      "category": "educacao",
-      "title": "UFGD abre vestibular de Letras-Libras com 60 vagas para pessoas surdas",
-      "short_description": "A UFGD está com inscrições abertas até 27/11/2026 para o vestibular do curso de Licenciatura em Letras-Libras, semipresencial, com 60 vagas prioritárias para pessoas surdas e ingresso em 2027. As inscrições vão de 5 de outubro a 27 de novembro pela Área de Seleção da UFGD, com classificação por análise do histórico escolar.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://www.ufgd.edu.br/noticias/ufgd-abre-inscricoes-para-vestibular-de-letras-libras-com-60-vagas-prioritarias-para-pessoas-surdas",
-      "source_name": "UFGD - Vestibular Letras-Libras 2027",
-      "location": "Dourados, MS",
-      "state": "MS",
-      "city": "Dourados",
-      "tags": [
-        "educacao",
-        "graduacao",
-        "libras",
-        "acessibilidade"
-      ],
-      "nivel": [
-        "Graduação"
-      ],
-      "mod": [
-        "Semipresencial"
-      ],
-      "social_keyword": "UFGD",
-      "social_subtitle": "60 vagas · Letras-Libras",
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-18",
-      "social_label": "EDUCAÇÃO",
-      "kw": [
-        "oportunidade",
-        "vagas",
-        "inscricoes"
-      ],
-      "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3363,7 +3891,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3403,7 +3931,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3449,7 +3977,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3492,7 +4020,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3539,7 +4067,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3587,7 +4115,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3624,7 +4152,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3667,7 +4195,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3705,7 +4233,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -3749,7 +4277,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -3793,7 +4321,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -3837,7 +4365,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -3883,7 +4411,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -3927,7 +4455,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -3973,7 +4501,7 @@
         "Pago"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -4017,7 +4545,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4061,7 +4589,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4109,7 +4637,7 @@
         "rua"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T15:33:49-03:00",
       "updated_at": "2026-11-17T15:33:49-03:00",
       "verified_at": "2026-11-17T15:33:49-03:00"
@@ -4153,7 +4681,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4197,7 +4725,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4243,52 +4771,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-17T11:33:15-03:00",
-      "updated_at": "2026-11-17T11:33:15-03:00",
-      "verified_at": "2026-11-17T11:33:15-03:00"
-    },
-    {
-      "id": "educacao-ifb-graduacao-sao-sebastiao-2027",
-      "category": "educacao",
-      "title": "IFB abre 150 vagas em graduações gratuitas no Campus São Sebastião",
-      "short_description": "O IFB recebe inscrições até 27/11/2026 para 150 vagas em cursos superiores gratuitos no Campus São Sebastião (DF), com ingresso no primeiro semestre de 2027. As opções são Licenciatura em Letras-Português (40 vagas), Licenciatura em Pedagogia (40), Tecnologia em Secretariado (40) e Tecnologia em Análise e Desenvolvimento de Sistemas (30). A seleção usa as notas do Enem de 2022 a 2025, sem vestibular próprio, conforme o Edital 11/2026.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://processoseletivo.ifb.edu.br/",
-      "source_name": "Instituto Federal de Brasília (IFB) - Edital 11/2026, Campus São Sebastião",
-      "source_type": "primary",
-      "location": "São Sebastião, DF",
-      "country": "Brasil",
-      "state": "DF",
-      "city": "São Sebastião",
-      "is_free": true,
-      "tags": [
-        "educacao",
-        "graduacao",
-        "gratuito",
-        "enem"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "IFB",
-      "social_subtitle": "150 vagas gratuitas · Enem",
-      "kw": [
-        "curso",
-        "vaga",
-        "inscricoes",
-        "gratuito"
-      ],
-      "nivel": [
-        "Graduação"
-      ],
-      "custo": [
-        "Gratuito"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -4332,7 +4815,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4376,7 +4859,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4422,53 +4905,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-17T11:33:15-03:00",
-      "updated_at": "2026-11-17T11:33:15-03:00",
-      "verified_at": "2026-11-17T11:33:15-03:00"
-    },
-    {
-      "id": "educacao-faeterj-duque-de-caxias-administracao-estrategica-2027",
-      "category": "educacao",
-      "title": "FAETERJ Duque de Caxias abre 30 vagas em especialização gratuita em Administração Estratégica",
-      "short_description": "A FAETERJ Duque de Caxias (FAETEC/RJ) recebe inscrições até 27/11/2026 para a especialização gratuita em Administração Estratégica de Negócios, com 30 vagas presenciais e 410 horas. As aulas ocorrem três vezes por semana, das 18h às 22h (dois dias presenciais e um online), ao longo de dois semestres. Podem se candidatar graduados em bacharelado, tecnólogo ou licenciatura; a inscrição é presencial na Secretaria Acadêmica da unidade e a seleção inclui prova escrita e análise do coeficiente de rendimento.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://secti.rj.gov.br/noticias/faetec-abre-inscricoes-gratuitas-para-pos-graduacao-em-duque-de-caxias",
-      "source_name": "FAETEC / FAETERJ Duque de Caxias - Especialização 2027 (SECTI-RJ)",
-      "source_type": "primary",
-      "location": "Duque de Caxias, RJ",
-      "country": "Brasil",
-      "state": "RJ",
-      "city": "Duque de Caxias",
-      "is_free": true,
-      "tags": [
-        "educacao",
-        "pos-graduacao",
-        "especializacao",
-        "gestao",
-        "gratuito"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "DUQUE DE CAXIAS",
-      "social_subtitle": "30 vagas gratuitas · Administração",
-      "kw": [
-        "curso",
-        "vaga",
-        "inscricoes",
-        "gratuito"
-      ],
-      "nivel": [
-        "Pós-graduação"
-      ],
-      "custo": [
-        "Gratuito"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -4512,7 +4949,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4556,7 +4993,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4600,7 +5037,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4644,7 +5081,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4688,51 +5125,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
-    },
-    {
-      "id": "esportes-3x3-campeonato-paulista-etapa-final-2026",
-      "category": "esportes",
-      "title": "Campeonato Paulista de Basquete 3x3 decide o título na etapa final em Diadema (SP)",
-      "short_description": "O Campeonato Paulista de Basquete 3x3 está com inscrições abertas para a etapa final de 2026, disputada entre 27 e 29/11/2026 em Diadema (SP). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "27/11/2026",
-      "deadline_date": "2026-11-27",
-      "official_link": "https://play.fiba3x3.com/events/e59ae24e-b10f-419d-ac22-2911b7f6dad1",
-      "source_name": "FIBA 3x3 - Campeonato Paulista de Basquete 3x3 - Etapa Final 2026",
-      "source_type": "primary",
-      "location": "Diadema (SP)",
-      "country": "Brasil",
-      "state": "SP",
-      "city": "Diadema",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "sao-paulo"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Torneio"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "Paulista 3x3",
-      "social_subtitle": "27 a 29/11 · Diadema-SP",
-      "kw": [
-        "basquete",
-        "3x3",
-        "campeonato",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -4772,7 +5165,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -4820,7 +5213,7 @@
         "prova"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T15:33:49-03:00",
       "updated_at": "2026-11-17T15:33:49-03:00",
       "verified_at": "2026-11-17T15:33:49-03:00"
@@ -4868,7 +5261,7 @@
         "6km"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-17T15:33:49-03:00",
       "updated_at": "2026-11-17T15:33:49-03:00",
       "verified_at": "2026-11-17T15:33:49-03:00"
@@ -4912,7 +5305,7 @@
         "Pago"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -4954,7 +5347,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -4998,7 +5391,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5035,7 +5428,7 @@
         "gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5079,7 +5472,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5119,7 +5512,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5165,7 +5558,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5211,7 +5604,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5252,7 +5645,7 @@
         "Processo seletivo"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5293,7 +5686,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5332,7 +5725,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-11T03:43:19-03:00",
       "updated_at": "2026-11-11T03:43:19-03:00",
       "verified_at": "2026-11-11T03:43:19-03:00"
@@ -5371,7 +5764,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-11T03:43:19-03:00",
       "updated_at": "2026-11-11T03:43:19-03:00",
       "verified_at": "2026-11-11T03:43:19-03:00"
@@ -5410,7 +5803,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-11T03:43:19-03:00",
       "updated_at": "2026-11-11T03:43:19-03:00",
       "verified_at": "2026-11-11T03:43:19-03:00"
@@ -5451,7 +5844,7 @@
         "Processo seletivo"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-12T13:09:33-03:00",
       "updated_at": "2026-11-12T13:09:33-03:00",
       "verified_at": "2026-11-12T13:09:33-03:00"
@@ -5492,7 +5885,7 @@
         "Estágio"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-06T13:47:29-03:00",
       "updated_at": "2026-11-06T13:47:29-03:00",
       "verified_at": "2026-11-06T13:47:29-03:00"
@@ -5534,7 +5927,7 @@
         "Jurídica"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-06T13:47:29-03:00",
       "updated_at": "2026-11-06T13:47:29-03:00",
       "verified_at": "2026-11-06T13:47:29-03:00"
@@ -5573,7 +5966,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-06T13:47:29-03:00",
       "updated_at": "2026-11-06T13:47:29-03:00",
       "verified_at": "2026-11-06T13:47:29-03:00"
@@ -5618,7 +6011,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00",
@@ -5660,7 +6053,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-06T00:56:48-03:00",
       "updated_at": "2026-11-06T00:56:48-03:00",
       "verified_at": "2026-11-06T00:56:48-03:00"
@@ -5693,7 +6086,7 @@
       "social_keyword": "CONQUISTA",
       "social_subtitle": "80 vagas gratuitas · BA",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T12:21:36-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -5738,7 +6131,7 @@
       "social_keyword": "USP",
       "social_subtitle": "1.610 vagas gratuitas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -5780,7 +6173,7 @@
       "social_keyword": "UFMS",
       "social_subtitle": "10 mil vagas online · MS",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T12:21:36-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -5825,7 +6218,7 @@
       "social_keyword": "TJSP",
       "social_subtitle": "132 vagas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -5867,7 +6260,7 @@
       "social_keyword": "SUZANO",
       "social_subtitle": "303 vagas de futsal · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T12:21:36-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -5908,7 +6301,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-02",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T02:19:02-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T02:19:02-03:00",
@@ -5951,7 +6344,7 @@
       "social_keyword": "SETEC",
       "social_subtitle": "39 vagas · Campinas/SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -5989,7 +6382,7 @@
       "social_keyword": "SANTA LUZIA",
       "social_subtitle": "Concurso público · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6027,7 +6420,7 @@
       "social_keyword": "PARAGUAÇU",
       "social_subtitle": "Concurso público · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6067,7 +6460,7 @@
       "social_keyword": "PORTO ALEGRE",
       "social_subtitle": "Esporte gratuito · 6 a 17 anos",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T16:26:22-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6112,7 +6505,7 @@
       "social_keyword": "PC-PE",
       "social_subtitle": "1.315 vagas · PE",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6154,7 +6547,7 @@
       "social_keyword": "PMMG",
       "social_subtitle": "90 vagas de oficial · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6197,7 +6590,7 @@
       "social_keyword": "REDES CORDIAIS",
       "social_subtitle": "5 mil vagas gratuitas · online",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6243,7 +6636,7 @@
       "social_keyword": "IFRJ",
       "social_subtitle": "Curso gratuito EaD · RJ",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -6288,7 +6681,7 @@
       "social_keyword": "GIL ALVES",
       "social_subtitle": "183 vagas · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6329,7 +6722,7 @@
       "social_keyword": "GUARAREMA",
       "social_subtitle": "Aulas gratuitas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T02:47:49-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T02:47:49-03:00",
@@ -6371,7 +6764,7 @@
       "social_keyword": "GOIÁS",
       "social_subtitle": "R$ 30 milhões · audiovisual",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T16:26:22-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6417,7 +6810,7 @@
       "social_keyword": "NEUROEDUCAÇÃO",
       "social_subtitle": "5 mil vagas gratuitas · online",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6463,7 +6856,7 @@
       "social_keyword": "FATECS",
       "social_subtitle": "Graduações gratuitas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6519,7 +6912,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "ESPORTES",
       "social_keyword": "VILA VELHA",
       "social_subtitle": "Núcleos esportivos gratuitos · ES",
@@ -6569,7 +6962,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "ESPORTES",
       "social_keyword": "HANDEBOL",
       "social_subtitle": "100 vagas gratuitas · São José dos Pinhais, PR",
@@ -6620,7 +7013,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "TRABALHO",
       "social_keyword": "JOVEM APRENDIZ",
       "social_subtitle": "Vagas em Salvador · BA",
@@ -6668,7 +7061,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "ESPORTES",
       "social_keyword": "PONTA GROSSA",
       "social_subtitle": "50 vagas gratuitas · PR",
@@ -6718,7 +7111,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "CULTURA",
       "social_keyword": "BIBLIOTECAS",
       "social_subtitle": "Pontos de Cultura · Nacional",
@@ -6772,7 +7165,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "ESPORTES",
       "social_keyword": "MARICÁ",
       "social_subtitle": "Judô, capoeira e samba raiz · RJ",
@@ -6822,7 +7215,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "EDUCAÇÃO",
       "social_keyword": "IFRS",
       "social_subtitle": "200+ cursos online gratuitos",
@@ -6876,7 +7269,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "CULTURA",
       "social_keyword": "FUNARTE",
       "social_subtitle": "Espaços culturais gratuitos",
@@ -6928,7 +7321,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "ESPORTES",
       "social_keyword": "CUIABÁ",
       "social_subtitle": "2,6 mil vagas gratuitas · MT",
@@ -6978,7 +7371,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "ESPORTES",
       "social_keyword": "CARIACICA",
       "social_subtitle": "Vagas esportivas gratuitas · ES",
@@ -7029,7 +7422,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-11-27",
+      "last_seen_date": "2026-11-29",
       "social_label": "TRABALHO",
       "social_keyword": "CIEE",
       "social_subtitle": "Estágio e Jovem Aprendiz",
@@ -7047,11 +7440,11 @@
   ],
   "version": "1.2.0",
   "last_updated": "2026-08-16T20:59:30-03:00",
-  "total": 161,
+  "total": 169,
   "counts": {
     "cultura": 15,
-    "educacao": 74,
+    "educacao": 77,
     "esportes": 39,
-    "trabalho": 33
+    "trabalho": 38
   }
 }
