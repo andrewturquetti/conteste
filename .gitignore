@@ -13,6 +13,9 @@
 # QR Code original (o site usa a copia em assets/qr-pix.jpeg)
 /QR Code.jpeg
 
+# Pacotes compactados de conteudo (nao vao para o site)
+/*.zip
+
 # Sistema / cache
 __pycache__/
 *.pyc
