@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:09:18-03:00",
+  "generated_at": "2026-11-29T11:57:33-03:00",
   "opportunities": [
     {
       "id": "educacao-uesc-pos-microbiologia-2027",
@@ -542,6 +542,94 @@
       "reliability_level": "B"
     },
     {
+      "id": "educacao-fapesq-game-dev-quest-2026",
+      "category": "educacao",
+      "title": "Game Dev Quest 2026 seleciona equipes de jogos digitais com aportes de até R$ 40 mil",
+      "short_description": "A 3ª edição do Game Dev Quest, da Secties e FAPESQ, apoia equipes de todo o País no desenvolvimento de jogos indie, com mentorias e aportes de R$ 20 mil e R$ 40 mil nas fases seguintes. Inscrições gratuitas até 18/12/2026 na plataforma SigFapesq.",
+      "deadline": "18/12/2026",
+      "deadline_date": "2026-12-18",
+      "official_link": "https://fapesq.rpp.br/noticias/governo-da-paraiba-abre-inscricoes-para-a-3a-edicao-do-game-dev-quest",
+      "source_name": "FAPESQ - Game Dev Quest (3ª edição)",
+      "location": "Campina Grande, PB",
+      "state": "PB",
+      "city": "Campina Grande",
+      "tags": [
+        "educacao",
+        "jogos-digitais",
+        "empreendedorismo",
+        "inovacao"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "GAME DEV QUEST",
+      "social_subtitle": "FAPESQ · até 18/12",
+      "kw": [
+        "jogos digitais",
+        "equipes",
+        "mentoria",
+        "empreendedorismo"
+      ],
+      "nivel": [
+        "Equipes"
+      ],
+      "mod": [
+        "Nacional"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T11:57:33-03:00",
+      "updated_at": "2026-11-29T11:57:33-03:00",
+      "verified_at": "2026-11-29T11:57:33-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "cultura-fcc-sc-pic-2026",
+      "category": "cultura",
+      "title": "Fundação Catarinense de Cultura abre edital do PIC 2026",
+      "short_description": "O Programa de Incentivo à Cultura (PIC) de Santa Catarina seleciona projetos culturais em artes cênicas, audiovisual, artes visuais, música, literatura, patrimônio e áreas integradas, com autorização para captação via incentivo fiscal. Inscrições na plataforma Prosas até 17/12/2026.",
+      "deadline": "17/12/2026",
+      "deadline_date": "2026-12-17",
+      "official_link": "https://cultura.sc.gov.br/editais-e-acoes/editais/26664-edital-pic-2026",
+      "source_name": "Fundação Catarinense de Cultura (FCC) - Edital PIC 2026",
+      "location": "Florianópolis, SC",
+      "state": "SC",
+      "city": "Florianópolis",
+      "tags": [
+        "cultura",
+        "edital",
+        "incentivo-fiscal",
+        "projetos-culturais"
+      ],
+      "social_label": "CULTURA",
+      "social_keyword": "PIC 2026",
+      "social_subtitle": "FCC · até 17/12",
+      "kw": [
+        "edital",
+        "cultura",
+        "incentivo fiscal",
+        "santa catarina"
+      ],
+      "nivel": [
+        "Pessoas físicas e jurídicas"
+      ],
+      "mod": [
+        "Estadual"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T11:57:33-03:00",
+      "updated_at": "2026-11-29T11:57:33-03:00",
+      "verified_at": "2026-11-29T11:57:33-03:00",
+      "reliability_level": "B"
+    },
+    {
       "id": "educacao-fapesp-biota-sintese-2026",
       "category": "educacao",
       "title": "FAPESP: chamada BIOTA Síntese e Transformação recebe propostas",
@@ -852,6 +940,140 @@
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-cnpq-inspiracao-bolsas-2026",
+      "category": "educacao",
+      "title": "CNPq e Petrobras abrem 1.500 bolsas para alunas negras do ensino médio",
+      "short_description": "O Projeto InspirAção (Chamada CNPq/Petrobras nº 31/2026) oferece 1.500 bolsas de iniciação científica júnior a alunas negras do ensino médio, com investimento de R$ 30,24 milhões. As propostas são submetidas por instituições de ensino e pesquisa credenciadas.",
+      "deadline": "08/12/2026",
+      "deadline_date": "2026-12-08",
+      "official_link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+      "source_name": "CNPq - Projeto InspirAção (Chamada 31/2026)",
+      "location": "Nacional",
+      "state": "BR",
+      "city": "Nacional",
+      "tags": [
+        "educacao",
+        "bolsa",
+        "ensino-medio",
+        "meninas-negras",
+        "iniciacao-cientifica"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "INSPIRAÇÃO",
+      "social_subtitle": "CNPq · até 08/12",
+      "kw": [
+        "bolsa",
+        "ensino medio",
+        "meninas negras",
+        "iniciacao cientifica"
+      ],
+      "nivel": [
+        "Ensino Médio"
+      ],
+      "mod": [
+        "Nacional"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T11:57:33-03:00",
+      "updated_at": "2026-11-29T11:57:33-03:00",
+      "verified_at": "2026-11-29T11:57:33-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-cnpq-mai-dai-2026",
+      "category": "educacao",
+      "title": "CNPq e CAPES financiam mestrado e doutorado para inovação (MAI/DAI)",
+      "short_description": "A Chamada CNPq/CAPES nº 30/2026 (MAI/DAI) apoia projetos de mestrado e doutorado acadêmicos desenvolvidos em parceria com empresas, com bolsas e recursos para pesquisa aplicada e inovação. Inscrições até 11/12/2026.",
+      "deadline": "11/12/2026",
+      "deadline_date": "2026-12-11",
+      "official_link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+      "source_name": "CNPq/CAPES - MAI/DAI (Chamada 30/2026)",
+      "location": "Nacional",
+      "state": "BR",
+      "city": "Nacional",
+      "tags": [
+        "educacao",
+        "bolsa",
+        "mestrado",
+        "doutorado",
+        "inovacao"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "MAI DAI",
+      "social_subtitle": "CNPq · até 11/12",
+      "kw": [
+        "mestrado",
+        "doutorado",
+        "inovacao",
+        "bolsa"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Nacional"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T11:57:33-03:00",
+      "updated_at": "2026-11-29T11:57:33-03:00",
+      "verified_at": "2026-11-29T11:57:33-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-cnpq-arc-eventos-2026",
+      "category": "educacao",
+      "title": "CNPq apoia eventos científicos, tecnológicos e de inovação (ARC)",
+      "short_description": "A Chamada CNPq nº 34/2026 (ARC) financia a realização de eventos científicos, tecnológicos e de inovação no País, como congressos, simpósios e workshops. A submissão é feita no sistema do CNPq até 04/12/2026.",
+      "deadline": "04/12/2026",
+      "deadline_date": "2026-12-04",
+      "official_link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+      "source_name": "CNPq - Auxílio à Promoção de Eventos (ARC) 34/2026",
+      "location": "Nacional",
+      "state": "BR",
+      "city": "Nacional",
+      "tags": [
+        "educacao",
+        "evento",
+        "pesquisa",
+        "financiamento"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "ARC EVENTOS",
+      "social_subtitle": "CNPq · até 04/12",
+      "kw": [
+        "eventos cientificos",
+        "auxilio",
+        "pesquisa",
+        "inovacao"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Nacional"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T11:57:33-03:00",
+      "updated_at": "2026-11-29T11:57:33-03:00",
+      "verified_at": "2026-11-29T11:57:33-03:00",
       "reliability_level": "B"
     },
     {
@@ -7986,10 +8208,10 @@
   ],
   "version": "1.2.0",
   "last_updated": "2026-08-16T20:59:30-03:00",
-  "total": 181,
+  "total": 186,
   "counts": {
-    "cultura": 16,
-    "educacao": 87,
+    "cultura": 17,
+    "educacao": 91,
     "esportes": 33,
     "trabalho": 45
   }
