@@ -1,6 +1,859 @@
 {
-  "generated_at": "2026-11-29T00:46:32-03:00",
+  "generated_at": "2026-11-29T04:09:18-03:00",
   "opportunities": [
+    {
+      "id": "educacao-uesc-pos-microbiologia-2027",
+      "category": "educacao",
+      "title": "UESC abre seleção do mestrado em Biologia e Biotecnologia de Microrganismos",
+      "short_description": "A Universidade Estadual de Santa Cruz recebe inscrições para o processo seletivo da pós-graduação em Biologia e Biotecnologia de Microrganismos, com edital e formulário na página do programa.",
+      "deadline": "18/12/2026",
+      "deadline_date": "2026-12-18",
+      "official_link": "https://www.uesc.br/microbiologia/index.php?item=conteudo_selecao.php",
+      "source_name": "UESC - Pós em Biologia e Biotecnologia de Microrganismos",
+      "location": "Ilhéus, BA (UESC)",
+      "state": "BA",
+      "city": "Ilhéus",
+      "tags": [
+        "educacao",
+        "mestrado",
+        "pos-graduacao",
+        "microbiologia"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "MESTRADO EM MICRORGANISMOS",
+      "social_subtitle": "UESC · até 18/12",
+      "kw": [
+        "mestrado",
+        "pos-graduacao",
+        "microbiologia",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-fica-sp-2026",
+      "category": "educacao",
+      "title": "Programa FICA-SP abre chamada para fixação de carreira acadêmica",
+      "short_description": "Chamada conjunta FAPESP/CNPq/Capes do PROFIX 2026/2027, que apoia a fixação de pesquisadores em instituições paulistas, com bolsa e fomento a projetos de pesquisa.",
+      "deadline": "26/02/2027",
+      "deadline_date": "2027-02-26",
+      "official_link": "https://fapesp.br/18238/chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-programa-fica-sp-fixacao-e-incentivo-a-carreira-academica-em-sao-paulo",
+      "source_name": "FAPESP - Programa FICA-SP (PROFIX)",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "pesquisa",
+        "carreira-academica",
+        "bolsa"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "FICA-SP",
+      "social_subtitle": "FAPESP · até 26/02",
+      "kw": [
+        "pesquisa",
+        "carreira-academica",
+        "bolsa",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-pipe-jornada-tecnologica-2026",
+      "category": "educacao",
+      "title": "PIPE Jornada Tecnológica tem 2ª rodada de chamada aberta",
+      "short_description": "Chamada da FAPESP para a fase 1 do PIPE Jornada Tecnológica, voltada a pequenas empresas que querem validar tecnologicamente um produto ou processo com apoio do programa.",
+      "deadline": "26/01/2027",
+      "deadline_date": "2027-01-26",
+      "official_link": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+      "source_name": "FAPESP - PIPE Jornada Tecnológica",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "inovacao",
+        "pipe",
+        "startup",
+        "fomento"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "PIPE JORNADA TECNOLÓGICA",
+      "social_subtitle": "FAPESP · até 26/01",
+      "kw": [
+        "inovacao",
+        "pipe",
+        "startup",
+        "fomento"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-idcap-itupeva-sp-2026",
+      "category": "trabalho",
+      "title": "Itupeva (SP) abre concurso unificado com 72 vagas e cadastro de reserva",
+      "short_description": "Concurso público 004/2026 da Prefeitura de Itupeva (SP) para cargos de níveis fundamental, médio, técnico e superior, incluindo professor, engenheiro, dentista, médico, contador e fiscal. Inscrições de 30/11 a 27/12/2026, com isenção em 30/11 e 1º/12.",
+      "deadline": "27/12/2026",
+      "deadline_date": "2026-12-27",
+      "official_link": "https://www.idcap.org.br/informacoes/280/",
+      "source_name": "IDCAP - Concurso Prefeitura de Itupeva/SP 004/2026",
+      "location": "Itupeva, SP",
+      "state": "SP",
+      "city": "Itupeva",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "prefeitura",
+        "sao-paulo",
+        "vagas"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "CONCURSO ITUPEVA/SP",
+      "social_subtitle": "IDCAP · até 27/12",
+      "kw": [
+        "concurso",
+        "prefeitura",
+        "sao-paulo",
+        "vagas"
+      ],
+      "nivel": [
+        "Fundamental",
+        "Médio",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-ifrn-professor-substituto-quimica-filosofia-2026",
+      "category": "trabalho",
+      "title": "IFRN: professor substituto de Química e Filosofia em Pau dos Ferros",
+      "short_description": "O campus Pau dos Ferros do IFRN abriu processo seletivo para professor substituto nas áreas de Química e Filosofia, com vaga por edital e contratação temporária.",
+      "deadline": "02/12/2026",
+      "deadline_date": "2026-12-02",
+      "official_link": "https://portal.ifrn.edu.br/campus/paudosferros/processo-seletivos-trabalhe-no-ifrn/professor-substituto-de-quimica-e-filosofia/",
+      "source_name": "IFRN - Professor Substituto de Química e Filosofia",
+      "location": "Pau dos Ferros, RN (IFRN)",
+      "state": "RN",
+      "city": "Pau dos Ferros",
+      "tags": [
+        "trabalho",
+        "professor-substituto",
+        "quimica",
+        "filosofia",
+        "ifrn"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "QUÍMICA E FILOSOFIA",
+      "social_subtitle": "IFRN · até 02/12",
+      "kw": [
+        "professor-substituto",
+        "quimica",
+        "filosofia",
+        "ifrn"
+      ],
+      "nivel": [
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-ifrn-professor-substituto-informatica-2026",
+      "category": "trabalho",
+      "title": "IFRN seleciona professor substituto de Informática em Currais Novos",
+      "short_description": "Edital 39/2026 do campus Currais Novos do IFRN para contratação de professor substituto na área de Informática. O processo tem inscrição por edital e prova de desempenho didático.",
+      "deadline": "06/12/2026",
+      "deadline_date": "2026-12-06",
+      "official_link": "https://portal.ifrn.edu.br/campus/curraisnovos/processo-seletivos-trabalhe-no-ifrn/informatica/",
+      "source_name": "IFRN - Professor Substituto de Informática (Currais Novos)",
+      "location": "Currais Novos, RN (IFRN)",
+      "state": "RN",
+      "city": "Currais Novos",
+      "tags": [
+        "trabalho",
+        "professor-substituto",
+        "informatica",
+        "ifrn",
+        "docencia"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "PROFESSOR DE INFORMÁTICA",
+      "social_subtitle": "IFRN · até 06/12",
+      "kw": [
+        "professor-substituto",
+        "informatica",
+        "ifrn",
+        "docencia"
+      ],
+      "nivel": [
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-ifrn-eja-fic-2027",
+      "category": "educacao",
+      "title": "IFRN seleciona estudantes para cursos FIC e técnicos integrados em EJA",
+      "short_description": "Processo seletivo do IFRN para cursos de formação inicial e continuada e para técnicos de nível médio integrados na modalidade Educação de Jovens e Adultos, com oferta gratuita nos campi.",
+      "deadline": "21/12/2026",
+      "deadline_date": "2026-12-21",
+      "official_link": "https://portal.ifrn.edu.br/campus/reitoria/processo-seletivos-estude-no-ifrn/cursos-de-formacao-inicial-e-continuada-fic-tecnicos-de-nivel-medio-integrados-na-modalidade-educacao-de-jovens-e-adultos-eja/",
+      "source_name": "IFRN - Cursos FIC e técnicos integrados (EJA)",
+      "location": "Natal, RN (IFRN)",
+      "state": "RN",
+      "city": "Natal",
+      "tags": [
+        "educacao",
+        "eja",
+        "curso-tecnico",
+        "gratuito"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "EJA NO IFRN",
+      "social_subtitle": "IFRN · até 21/12",
+      "kw": [
+        "eja",
+        "curso-tecnico",
+        "gratuito",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Técnico"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-ifrn-estagio-adm-gestao-publica-2026",
+      "category": "trabalho",
+      "title": "IFRN oferece estágio de nível superior em Administração e Gestão Pública",
+      "short_description": "O campus São Paulo do Potengi do IFRN seleciona estagiários de nível superior em Administração ou Gestão Pública, com bolsa e carga horária compatível com os estudos.",
+      "deadline": "06/12/2026",
+      "deadline_date": "2026-12-06",
+      "official_link": "https://portal.ifrn.edu.br/campus/sao-paulo-do-potengi/processo-seletivos-trabalhe-no-ifrn/nivel-superior-em-administracao-ou-nivel-superior-em-gestao-publica/",
+      "source_name": "IFRN - Estágio em Administração/Gestão Pública",
+      "location": "São Paulo do Potengi, RN (IFRN)",
+      "state": "RN",
+      "city": "São Paulo do Potengi",
+      "tags": [
+        "trabalho",
+        "estagio",
+        "administracao",
+        "gestao-publica",
+        "ifrn"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "ESTÁGIO EM GESTÃO PÚBLICA",
+      "social_subtitle": "IFRN · até 06/12",
+      "kw": [
+        "estagio",
+        "administracao",
+        "gestao-publica",
+        "ifrn"
+      ],
+      "nivel": [
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-ifrn-professor-substituto-ingles-2026",
+      "category": "trabalho",
+      "title": "IFRN abre vaga de professor substituto de Língua Inglesa em Caicó",
+      "short_description": "Edital 67/2026 do campus Caicó do IFRN para professor substituto de Língua Inglesa, com inscrição pelo edital publicado na página Trabalhe no IFRN.",
+      "deadline": "01/12/2026",
+      "deadline_date": "2026-12-01",
+      "official_link": "https://portal.ifrn.edu.br/campus/caico/processo-seletivos-trabalhe-no-ifrn/a/",
+      "source_name": "IFRN - Professor Substituto de Língua Inglesa (Caicó)",
+      "location": "Caicó, RN (IFRN)",
+      "state": "RN",
+      "city": "Caicó",
+      "tags": [
+        "trabalho",
+        "professor-substituto",
+        "ingles",
+        "ifrn",
+        "docencia"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "PROFESSOR DE INGLÊS",
+      "social_subtitle": "IFRN · até 01/12",
+      "kw": [
+        "professor-substituto",
+        "ingles",
+        "ifrn",
+        "docencia"
+      ],
+      "nivel": [
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-ifce-mentores-incubadora-2026",
+      "category": "trabalho",
+      "title": "IFCE seleciona mentores para incubadora de empresas em Maracanaú",
+      "short_description": "Edital 06/2026 do campus Maracanaú do IFCE para seleção de tutores de polo e mentores que vão atuar na incubadora de empresas, com bolsa vinculada ao projeto.",
+      "deadline": "30/12/2026",
+      "deadline_date": "2026-12-30",
+      "official_link": "https://ifce.edu.br/campus/maracanau/trabalhe-no-ifce/maracanau-edital-062026-mentores-incubadora/",
+      "source_name": "IFCE - Mentores da Incubadora (Maracanaú)",
+      "location": "Maracanaú, CE (IFCE)",
+      "state": "CE",
+      "city": "Maracanaú",
+      "tags": [
+        "trabalho",
+        "bolsa",
+        "mentoria",
+        "incubadora",
+        "ifce"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "MENTORES INCUBADORA",
+      "social_subtitle": "IFCE · até 30/12",
+      "kw": [
+        "bolsa",
+        "mentoria",
+        "incubadora",
+        "ifce"
+      ],
+      "nivel": [
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-ifce-cursos-tecnicos-2027-1",
+      "category": "educacao",
+      "title": "IFCE abre processo seletivo 2027.1 para cursos técnicos subsequentes",
+      "short_description": "Seleção multicampi do IFCE para cursos técnicos na forma subsequente, para quem já concluiu o ensino médio, com oferta gratuita em campi de todo o Ceará.",
+      "deadline": "01/02/2027",
+      "deadline_date": "2027-02-01",
+      "official_link": "https://ifce.edu.br/campus/reitoria/estude-no-ifce/processo-seletivo-20271-multicampi-subsequentes/",
+      "source_name": "IFCE - Processo Seletivo 2027.1 (cursos técnicos)",
+      "location": "Fortaleza, CE (IFCE)",
+      "state": "CE",
+      "city": "Fortaleza",
+      "tags": [
+        "educacao",
+        "curso-tecnico",
+        "gratuito",
+        "processo-seletivo"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "CURSOS TÉCNICOS IFCE",
+      "social_subtitle": "IFCE · até 01/02",
+      "kw": [
+        "curso-tecnico",
+        "gratuito",
+        "processo-seletivo",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Técnico"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "cultura-ifce-show-de-talentos-2026",
+      "category": "cultura",
+      "title": "IFCE Maracanaú inscreve para o 3º Show de Talentos Olímpia Aguiar",
+      "short_description": "O campus Maracanaú do IFCE abriu inscrições para a terceira edição do Show de Talentos Olímpia Aguiar, concurso cultural de música, dança e outras expressões artísticas.",
+      "deadline": "08/12/2026",
+      "deadline_date": "2026-12-08",
+      "official_link": "https://ifce.edu.br/campus/maracanau/concursos-culturais/inscricoes-terceiro-show-de-talentos/",
+      "source_name": "IFCE - 3º Show de Talentos Olímpia Aguiar",
+      "location": "Maracanaú, CE (IFCE)",
+      "state": "CE",
+      "city": "Maracanaú",
+      "tags": [
+        "cultura",
+        "concurso-cultural",
+        "talentos",
+        "arte",
+        "ifce"
+      ],
+      "social_label": "CULTURA",
+      "social_keyword": "SHOW DE TALENTOS",
+      "social_subtitle": "IFCE · até 08/12",
+      "kw": [
+        "concurso-cultural",
+        "talentos",
+        "arte",
+        "ifce"
+      ],
+      "nivel": [
+        "Fundamental",
+        "Médio",
+        "Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-biota-sintese-2026",
+      "category": "educacao",
+      "title": "FAPESP: chamada BIOTA Síntese e Transformação recebe propostas",
+      "short_description": "Chamada do programa BIOTA-FAPESP voltada à síntese e à transformação do conhecimento sobre biodiversidade, com foco em aplicações para políticas públicas e gestão ambiental em São Paulo.",
+      "deadline": "04/12/2026",
+      "deadline_date": "2026-12-04",
+      "official_link": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+      "source_name": "FAPESP - BIOTA Síntese e Transformação",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "pesquisa",
+        "biodiversidade",
+        "meio-ambiente"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "BIOTA SÍNTESE",
+      "social_subtitle": "FAPESP · até 04/12",
+      "kw": [
+        "pesquisa",
+        "biodiversidade",
+        "meio-ambiente",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-bepe-iniciacao-cientifica-2026",
+      "category": "educacao",
+      "title": "FAPESP recebe propostas de BEPE para iniciação científica no exterior",
+      "short_description": "Chamada da Bolsa Estágio de Pesquisa no Exterior (BEPE) para alunos de iniciação científica que vão desenvolver parte do projeto em instituição estrangeira.",
+      "deadline": "11/12/2026",
+      "deadline_date": "2026-12-11",
+      "official_link": "https://fapesp.br/18416/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-iniciacao-cientifica-2026",
+      "source_name": "FAPESP - BEPE Iniciação Científica",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "bolsa",
+        "iniciacao-cientifica",
+        "exterior",
+        "pesquisa"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "BEPE INICIAÇÃO CIENTÍFICA",
+      "social_subtitle": "FAPESP · até 11/12",
+      "kw": [
+        "bolsa",
+        "iniciacao-cientifica",
+        "exterior",
+        "pesquisa"
+      ],
+      "nivel": [
+        "Graduação"
+      ],
+      "mod": [
+        "Exterior"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-desafios-amazonia-2026",
+      "category": "educacao",
+      "title": "FAPESP lança chamada do Programa Desafios da Amazônia",
+      "short_description": "Chamada de propostas para a Rede de Pesquisa e Inovação da Amazônia Legal, com apoio a projetos de instituições de ciência e tecnologia sediadas na região. O edital detalha itens financiáveis e vedações.",
+      "deadline": "08/12/2026",
+      "deadline_date": "2026-12-08",
+      "official_link": "https://fapesp.br/18249/chamada-de-propostas-programa-desafios-da-amazonia",
+      "source_name": "FAPESP - Programa Desafios da Amazônia",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "pesquisa",
+        "amazonia",
+        "chamada",
+        "fomento"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "DESAFIOS DA AMAZÔNIA",
+      "social_subtitle": "FAPESP · até 08/12",
+      "kw": [
+        "pesquisa",
+        "amazonia",
+        "chamada",
+        "fomento"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-bepe-mestrado-2026",
+      "category": "educacao",
+      "title": "FAPESP abre BEPE para estágio de pesquisa no exterior no mestrado",
+      "short_description": "A Bolsa Estágio de Pesquisa no Exterior (BEPE) financia a permanência de mestrandos em instituições estrangeiras, com passagem aérea, seguro-viagem e auxílio instalação. A submissão é feita pelo orientador no sistema da FAPESP.",
+      "deadline": "11/12/2026",
+      "deadline_date": "2026-12-11",
+      "official_link": "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026",
+      "source_name": "FAPESP - Bolsa Estágio de Pesquisa no Exterior (BEPE) Mestrado",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "bolsa",
+        "mestrado",
+        "exterior",
+        "pesquisa"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "BEPE MESTRADO",
+      "social_subtitle": "FAPESP · até 11/12",
+      "kw": [
+        "bolsa",
+        "mestrado",
+        "exterior",
+        "pesquisa"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Exterior"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapes-forest-pathways-2026",
+      "category": "educacao",
+      "title": "FAPES abre chamada transnacional Forest Pathways 2026",
+      "short_description": "Chamada conjunta internacional coordenada com agências de outros países para pesquisa florestal, com participação da FAPES e submissão pelo formulário da rede Forest Pathways.",
+      "deadline": "02/12/2026",
+      "deadline_date": "2026-12-02",
+      "official_link": "https://fapes.es.gov.br/media/Editais/diretrizes-forest-pathways-2026.pdf",
+      "source_name": "FAPES - Forest Pathways 2026",
+      "location": "Vitória, ES (FAPES)",
+      "state": "ES",
+      "city": "Vitória",
+      "tags": [
+        "educacao",
+        "pesquisa",
+        "florestas",
+        "internacional"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "FOREST PATHWAYS",
+      "social_subtitle": "FAPES · até 02/12",
+      "kw": [
+        "pesquisa",
+        "florestas",
+        "internacional",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fapesp-comunicar-ciencia-2026",
+      "category": "educacao",
+      "title": "Edital Comunicar Ciência 2026 abre bolsas de divulgação científica",
+      "short_description": "Edital da FAPESP em parceria com o Canal Futura que concede bolsas para produção de podcast, vídeos e reportagens de divulgação científica, com supervisão editorial e exibição nas multitelas do Futura.",
+      "deadline": "06/01/2027",
+      "deadline_date": "2027-01-06",
+      "official_link": "https://fapesp.br/18498/edital-comunicar-ciencia-2026",
+      "source_name": "FAPESP - Edital Comunicar Ciência",
+      "location": "São Paulo, SP (FAPESP)",
+      "state": "SP",
+      "city": "São Paulo",
+      "tags": [
+        "educacao",
+        "bolsa",
+        "divulgacao-cientifica",
+        "audiovisual"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "COMUNICAR CIÊNCIA",
+      "social_subtitle": "FAPESP · até 06/01",
+      "kw": [
+        "bolsa",
+        "divulgacao-cientifica",
+        "audiovisual",
+        "inscricoes"
+      ],
+      "nivel": [
+        "Graduação",
+        "Pós-graduação"
+      ],
+      "mod": [
+        "Remoto"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-idcap-santana-ap-gcm-2026",
+      "category": "trabalho",
+      "title": "Concurso da Guarda Civil Municipal de Santana (AP) vai até 3 de dezembro",
+      "short_description": "O Instituto IDCAP recebe inscrições para o concurso público 001/2026 da Prefeitura de Santana, no Amapá, com 50 vagas imediatas para Guarda Civil Municipal classe III mais cadastro de reserva. Há prova de aptidão física (TAF).",
+      "deadline": "03/12/2026",
+      "deadline_date": "2026-12-03",
+      "official_link": "https://www.idcap.org.br/informacoes/253/",
+      "source_name": "IDCAP - Concurso GCM Santana/AP 001/2026",
+      "location": "Santana, AP",
+      "state": "AP",
+      "city": "Santana",
+      "tags": [
+        "trabalho",
+        "concurso",
+        "guarda-municipal",
+        "amapa",
+        "seguranca"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "GCM SANTANA/AP",
+      "social_subtitle": "IDCAP · até 03/12",
+      "kw": [
+        "concurso",
+        "guarda-municipal",
+        "amapa",
+        "seguranca"
+      ],
+      "nivel": [
+        "Médio"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-11-29",
+      "first_seen_date": "2026-11-29",
+      "last_seen_date": "2026-11-29",
+      "created_at": "2026-11-29T04:09:18-03:00",
+      "updated_at": "2026-11-29T04:09:18-03:00",
+      "verified_at": "2026-11-29T04:09:18-03:00",
+      "reliability_level": "B"
+    },
     {
       "id": "educacao-uesc-mestrado-quimica-2026",
       "category": "educacao",
@@ -2569,49 +3422,6 @@
       "verified_at": "2026-11-23T18:00:24-03:00"
     },
     {
-      "id": "educacao-ifba-especializacao-literatura-ensino-diversidade-2026",
-      "category": "educacao",
-      "title": "IFBA recebe inscrições para especialização gratuita em Literatura",
-      "short_description": "O IFBA recebe inscrições até 28 de novembro de 2026 na seleção da especialização gratuita em Literatura, Ensino e Diversidade, do Edital 27/2026/PRPGI. A escolha dos candidatos usa carta de intenção e avaliação de currículo, com barema próprio, e as regras, os anexos e as retificações estão na página do edital.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://portal.ifba.edu.br/prpgi/editais/2026/edital-no-27-2026-prpgi-ifba",
-      "source_name": "IFBA - Edital 27/2026/PRPGI (Especialização em Literatura, Ensino e Diversidade)",
-      "location": "Salvador, BA (IFBA)",
-      "state": "BA",
-      "city": "Salvador",
-      "tags": [
-        "educacao",
-        "especializacao",
-        "literatura",
-        "gratuito",
-        "ifba"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-23",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "IFBA",
-      "social_subtitle": "Especialização gratuita até 28/11",
-      "kw": [
-        "oportunidade",
-        "inscricoes",
-        "pos-graduacao",
-        "gratuito"
-      ],
-      "nivel": [
-        "Pós-graduação"
-      ],
-      "is_free": true,
-      "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-23T18:00:24-03:00",
-      "updated_at": "2026-11-23T18:00:24-03:00",
-      "verified_at": "2026-11-23T18:00:24-03:00"
-    },
-    {
       "id": "cultura-ufsc-fazendo-genero-14-atividades-artisticas-2027",
       "category": "cultura",
       "title": "Fazendo Gênero 14 abre chamada para atividades artísticas e culturais",
@@ -4283,50 +5093,6 @@
       "verified_at": "2026-11-17T16:36:03-03:00"
     },
     {
-      "id": "esportes-3x3-torneio-lib-campo-largo-2026",
-      "category": "esportes",
-      "title": "Torneio LIB de Basquete 3x3 acontece em Campo Largo (PR)",
-      "short_description": "O Torneio LIB de Basquete 3x3 está com inscrições abertas e será disputado em 28 e 29/11/2026 em Campo Largo (PR). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://play.fiba3x3.com/events/0d280619-e163-4fe8-81d4-29ebe774252a",
-      "source_name": "FIBA 3x3 - Torneio LIB de Basquete 3x3",
-      "source_type": "primary",
-      "location": "Campo Largo (PR)",
-      "country": "Brasil",
-      "state": "PR",
-      "city": "Campo Largo",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "parana"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Torneio"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "Torneio LIB 3x3",
-      "social_subtitle": "28 e 29/11 · Campo Largo-PR",
-      "kw": [
-        "basquete",
-        "3x3",
-        "torneio",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
-    },
-    {
       "id": "esportes-3x3-tier-one-etapa-2-caxias-do-sul-2026",
       "category": "esportes",
       "title": "TIER ONE de Basquete 3x3 tem 2ª etapa em Caxias do Sul (RS)",
@@ -4415,50 +5181,6 @@
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
-    },
-    {
-      "id": "esportes-3x3-ruas-com-arte-passo-fundo-2026",
-      "category": "esportes",
-      "title": "Ruas com Arte 3x3 leva o basquete de rua a Passo Fundo (RS)",
-      "short_description": "O Ruas com Arte 3x3 está com inscrições abertas para o evento de 28/11/2026 em Passo Fundo (RS). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://play.fiba3x3.com/events/8c8e3137-85c1-4fd2-9dab-d9c7f9cfce36",
-      "source_name": "FIBA 3x3 - Ruas com Arte 3x3",
-      "source_type": "primary",
-      "location": "Passo Fundo (RS)",
-      "country": "Brasil",
-      "state": "RS",
-      "city": "Passo Fundo",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "rio-grande-do-sul"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Festival"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "Ruas com Arte 3x3",
-      "social_subtitle": "28/11 · Passo Fundo-RS",
-      "kw": [
-        "basquete",
-        "3x3",
-        "rua",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
     },
     {
       "id": "educacao-residencia-saude-df-565-vagas-2027",
@@ -4643,94 +5365,6 @@
       "verified_at": "2026-11-17T15:33:49-03:00"
     },
     {
-      "id": "esportes-3x3-jbl-festival-sao-paulo-2026",
-      "category": "esportes",
-      "title": "JBL Festival de Basquete 3x3 reúne equipes em São Paulo (SP)",
-      "short_description": "O JBL Festival de Basquete 3x3 está com inscrições abertas para o evento de 28/11/2026 em São Paulo (SP). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://play.fiba3x3.com/events/d239caec-1a40-4ec6-936e-3373640fe35f",
-      "source_name": "FIBA 3x3 - JBL Festival de Basquete 3x3",
-      "source_type": "primary",
-      "location": "São Paulo (SP)",
-      "country": "Brasil",
-      "state": "SP",
-      "city": "São Paulo",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "sao-paulo"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Festival"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "JBL Festival 3x3",
-      "social_subtitle": "28/11 · São Paulo-SP",
-      "kw": [
-        "basquete",
-        "3x3",
-        "festival",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
-    },
-    {
-      "id": "esportes-3x3-inter-municipal-amapaense-etapa-final-macapa-2026",
-      "category": "esportes",
-      "title": "Inter-municipal Amapaense de Basquete 3x3 tem etapa final em Macapá (AP)",
-      "short_description": "O Inter-municipal Amapaense de Basquete 3x3 está com inscrições abertas para a etapa final, marcada para 28 e 29/11/2026 em Macapá (AP). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://play.fiba3x3.com/events/791111a2-4151-40a9-a216-dc27303c9079",
-      "source_name": "FIBA 3x3 - Inter-municipal Amapaense de Basquete 3x3 - Etapa Final Macapá",
-      "source_type": "primary",
-      "location": "Macapá (AP)",
-      "country": "Brasil",
-      "state": "AP",
-      "city": "Macapá",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "amapa"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Torneio"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "Amapaense 3x3",
-      "social_subtitle": "28 e 29/11 · Macapá-AP",
-      "kw": [
-        "basquete",
-        "3x3",
-        "torneio",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
-    },
-    {
       "id": "educacao-impa-tech-graduacao-matematica-tecnologia-2027",
       "category": "educacao",
       "title": "IMPA Tech abre 150 vagas em graduação gratuita em Matemática, IA e Ciência de Dados",
@@ -4812,50 +5446,6 @@
         "basquete",
         "3x3",
         "torneio",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
-    },
-    {
-      "id": "esportes-3x3-futuro-do-basquete-escolar-joao-pessoa-2026",
-      "category": "esportes",
-      "title": "Futuro do Basquete 3x3 Escolar abre inscrições em João Pessoa (PB)",
-      "short_description": "O projeto Futuro do Basquete 3x3 - Escolar está com inscrições abertas para o torneio de 28/11/2026 em João Pessoa (PB). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://play.fiba3x3.com/events/e4e3d3a1-81b1-4f54-a145-b7ca24d72c25",
-      "source_name": "FIBA 3x3 - Futuro do Basquete 3x3 - Escolar",
-      "source_type": "primary",
-      "location": "João Pessoa (PB)",
-      "country": "Brasil",
-      "state": "PB",
-      "city": "João Pessoa",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "paraiba"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Torneio"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "Futuro do Basquete",
-      "social_subtitle": "28/11 · João Pessoa-PB",
-      "kw": [
-        "basquete",
-        "3x3",
-        "escolar",
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
@@ -5078,50 +5668,6 @@
         "basquete",
         "3x3",
         "copa",
-        "inscricao"
-      ],
-      "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-11-29",
-      "created_at": "2026-11-17T16:36:03-03:00",
-      "updated_at": "2026-11-17T16:36:03-03:00",
-      "verified_at": "2026-11-17T16:36:03-03:00"
-    },
-    {
-      "id": "esportes-3x3-circuito-roraimense-2-etapa-boa-vista-2026",
-      "category": "esportes",
-      "title": "Circuito Roraimense de Basquete 3x3 realiza 2ª etapa em Boa Vista (RR)",
-      "short_description": "O Circuito Roraimense Clniscan de Basquete 3x3 está com inscrições abertas para a 2ª etapa de 2026, marcada para 28 e 29/11/2026 em Boa Vista (RR). As equipes se inscrevem pela plataforma oficial FIBA 3x3, que reúne a página do evento, o regulamento e as informações da competição.",
-      "deadline": "28/11/2026",
-      "deadline_date": "2026-11-28",
-      "official_link": "https://play.fiba3x3.com/events/241f3686-87e0-48ee-9d25-4a43cccde092",
-      "source_name": "FIBA 3x3 - 2ª Etapa Circuito Roraimense Clniscan de Basquete 3x3 2026",
-      "source_type": "primary",
-      "location": "Boa Vista (RR)",
-      "country": "Brasil",
-      "state": "RR",
-      "city": "Boa Vista",
-      "tags": [
-        "esportes",
-        "basquete",
-        "3x3",
-        "roraima"
-      ],
-      "modEsporte": [
-        "Basquete 3x3"
-      ],
-      "formato": [
-        "Torneio"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-17",
-      "social_label": "ESPORTES",
-      "social_keyword": "Circuito Roraimense 3x3",
-      "social_subtitle": "28 e 29/11 · Boa Vista-RR",
-      "kw": [
-        "basquete",
-        "3x3",
-        "circuito",
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
@@ -7440,11 +7986,11 @@
   ],
   "version": "1.2.0",
   "last_updated": "2026-08-16T20:59:30-03:00",
-  "total": 169,
+  "total": 181,
   "counts": {
-    "cultura": 15,
-    "educacao": 77,
-    "esportes": 39,
-    "trabalho": 38
+    "cultura": 16,
+    "educacao": 87,
+    "esportes": 33,
+    "trabalho": 45
   }
 }
