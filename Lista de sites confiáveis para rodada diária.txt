@@ -182,6 +182,7 @@ https://www.sympla.com.br/
 https://www.even3.com.br/
 https://doity.com.br/
 https://www.eventbrite.com.br/
+https://www.ticketmaster.com.br/
 https://www.meetup.com/
 https://sebrae.com.br/
 https://www.escolavirtual.gov.br/
@@ -223,6 +224,7 @@ Cultura, artes, audiovisual e projetos sociais
 
 https://mapa.cultura.gov.br/
 https://culteditais.cultura.gov.br/
+https://escult.cultura.gov.br/course/
 https://saas.mapas.cultura.gov.br/
 https://produtos.prosas.com.br/editais
 https://www.gov.br/funarte/pt-br

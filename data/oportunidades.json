@@ -1,6 +1,320 @@
 {
-  "generated_at": "2026-12-01T15:05:39-03:00",
+  "generated_at": "2026-12-02T02:23:50-03:00",
   "opportunities": [
+    {
+      "id": "educacao-uepa-600-vagas-especializacao-ead-uab-2027",
+      "category": "educacao",
+      "title": "UEPA abre 600 vagas em especializações gratuitas a distância (UAB)",
+      "short_description": "A Universidade do Estado do Pará (UEPA) abre 600 vagas em especializações gratuitas a distância pelo programa Universidade Aberta do Brasil (UAB), nos cursos de Educação Especial (AEE), Transtorno do Espectro Autista (TEA), Ensino de Ciências e Gestão Escolar. Inscrições até 09/12/2026.",
+      "deadline": "09/12/2026",
+      "deadline_date": "2026-12-09",
+      "official_link": "https://prosel.uepa.br/uabpg26/",
+      "source_name": "UEPA - Especializações gratuitas EAD (UAB) 2027",
+      "location": "Belém, PA (EaD)",
+      "state": "PA",
+      "city": "Belém",
+      "tags": [
+        "educacao",
+        "especializacao",
+        "uab",
+        "ead",
+        "gratuito"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "ESPECIALIZAÇÃO EAD",
+      "social_subtitle": "UEPA · até 09/12",
+      "kw": [
+        "especialização",
+        "ead",
+        "uab",
+        "pará",
+        "uepa"
+      ],
+      "nivel": [
+        "Ensino Superior"
+      ],
+      "mod": [
+        "EaD"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-sc-cursos-tecnicos-gratuitos-matricula-2027",
+      "category": "educacao",
+      "title": "Santa Catarina abre nova etapa de matrículas em cursos técnicos gratuitos",
+      "short_description": "A rede estadual de Santa Catarina abre, de 3 a 8 de dezembro de 2026, uma nova etapa de matrículas para cursos técnicos gratuitos (vagas remanescentes do Ensino Técnico Gratuito), com ingresso no 1º semestre de 2027.",
+      "deadline": "08/12/2026",
+      "deadline_date": "2026-12-08",
+      "official_link": "https://www.sed.sc.gov.br/",
+      "source_name": "SED-SC - Cursos Técnicos Gratuitos (matrículas) 2027",
+      "location": "Santa Catarina",
+      "state": "SC",
+      "city": "",
+      "tags": [
+        "educacao",
+        "curso-tecnico",
+        "matricula",
+        "gratuito",
+        "santa-catarina"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "CURSO TÉCNICO",
+      "social_subtitle": "SED-SC · até 08/12",
+      "kw": [
+        "curso técnico",
+        "matrícula",
+        "santa catarina"
+      ],
+      "nivel": [
+        "Ensino Médio"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-ifsc-280-vagas-especializacao-gestao-publica-2027",
+      "category": "educacao",
+      "title": "IFSC abre 280 vagas em especialização gratuita online em Gestão Pública",
+      "short_description": "O Instituto Federal de Santa Catarina (IFSC) abre 280 vagas em especialização gratuita e 100% online em Gestão Pública, com ingresso em 2027 e seleção por sorteio. Inscrições de 24/11 a 14/12/2026.",
+      "deadline": "14/12/2026",
+      "deadline_date": "2026-12-14",
+      "official_link": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
+      "source_name": "IFSC - Especialização em Gestão Pública 2027",
+      "location": "Santa Catarina (EaD)",
+      "state": "SC",
+      "city": "",
+      "tags": [
+        "educacao",
+        "especializacao",
+        "gestao-publica",
+        "ead",
+        "gratuito"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "GESTÃO PÚBLICA",
+      "social_subtitle": "IFSC · até 14/12",
+      "kw": [
+        "especialização",
+        "gestão pública",
+        "santa catarina",
+        "ifsc"
+      ],
+      "nivel": [
+        "Ensino Superior"
+      ],
+      "mod": [
+        "EaD"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-ifpa-30-vagas-especializacao-agroextrativismo-2027",
+      "category": "educacao",
+      "title": "IFPA abre 30 vagas em especialização gratuita em Agroextrativismo Pesqueiro",
+      "short_description": "O IFPA (Campus Vigia) abre 30 vagas na especialização gratuita em Agroextrativismo Pesqueiro e Desenvolvimento Rural, com aulas online e presenciais em 2027. Inscrições por e-mail até 31/12/2026.",
+      "deadline": "31/12/2026",
+      "deadline_date": "2026-12-31",
+      "official_link": "https://www.ifpa.edu.br/",
+      "source_name": "IFPA - Especialização em Agroextrativismo Pesqueiro 2027",
+      "location": "Vigia, PA",
+      "state": "PA",
+      "city": "Vigia",
+      "tags": [
+        "educacao",
+        "especializacao",
+        "agroextrativismo",
+        "ifpa",
+        "gratuito"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "AGROEXTRATIVISMO",
+      "social_subtitle": "IFPA · até 31/12",
+      "kw": [
+        "especialização",
+        "pesca",
+        "pará",
+        "ifpa"
+      ],
+      "nivel": [
+        "Ensino Superior"
+      ],
+      "mod": [
+        "Presencial",
+        "EaD"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-if-goiano-mestrado-doutorado-2027",
+      "category": "educacao",
+      "title": "IF Goiano abre 163 vagas em mestrado e doutorado gratuitos para 2027",
+      "short_description": "O Instituto Federal Goiano (IF Goiano) abre 163 vagas gratuitas em 13 cursos de mestrado e 5 de doutorado para ingresso em 2027, nos campi Rio Verde, Urutaí, Ceres e Morrinhos. Inscrições de 07/12/2026 a 05/02/2027.",
+      "deadline": "05/02/2027",
+      "deadline_date": "2027-02-05",
+      "official_link": "https://ps.ifgoiano.edu.br/",
+      "source_name": "IF Goiano - Mestrado e Doutorado 2027",
+      "location": "Goiás (Rio Verde, Urutaí, Ceres, Morrinhos)",
+      "state": "GO",
+      "city": "",
+      "tags": [
+        "educacao",
+        "mestrado",
+        "doutorado",
+        "pos-graduacao",
+        "gratuito"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "MESTRADO E DOUTORADO",
+      "social_subtitle": "IF Goiano · até 05/02",
+      "kw": [
+        "mestrado",
+        "doutorado",
+        "goiás",
+        "if goiano"
+      ],
+      "nivel": [
+        "Ensino Superior"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "trabalho-guarulhos-sp-concurso-10-2026",
+      "category": "trabalho",
+      "title": "Guarulhos (SP) abre concurso público 10/2026",
+      "short_description": "A Prefeitura de Guarulhos (SP) abre o Concurso Público nº 10/2026 (SGE01) para provimento de cargos efetivos. As inscrições são feitas pelo site do IBAM-SP até 05/01/2027.",
+      "deadline": "05/01/2027",
+      "deadline_date": "2027-01-05",
+      "official_link": "https://www.ibamsp-concursos.org.br/informacoes/216/",
+      "source_name": "Prefeitura de Guarulhos (SP) - Concurso 10/2026 (IBAM-SP)",
+      "location": "Guarulhos, SP",
+      "state": "SP",
+      "city": "Guarulhos",
+      "tags": [
+        "trabalho",
+        "concurso-publico",
+        "prefeitura"
+      ],
+      "social_label": "TRABALHO",
+      "social_keyword": "GUARULHOS",
+      "social_subtitle": "IBAM-SP · até 05/01",
+      "kw": [
+        "concurso público",
+        "prefeitura",
+        "são paulo",
+        "guarulhos"
+      ],
+      "nivel": [
+        "Ver edital"
+      ],
+      "mod": [
+        "Presencial"
+      ],
+      "is_free": false,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
+    {
+      "id": "educacao-fiocruz-1000-vagas-especializacao-ead-2027",
+      "category": "educacao",
+      "title": "Fiocruz abre 1.000 vagas em especialização gratuita a distância para 2027",
+      "short_description": "A Fiocruz (ENSP) abre 1.000 vagas em especialização gratuita EaD em Prevenção da Violência contra as Mulheres, com ingresso em 2027 e inscrições de 06/12/2026 a 15/01/2027 pela plataforma Acesso Fiocruz.",
+      "deadline": "15/01/2027",
+      "deadline_date": "2027-01-15",
+      "official_link": "https://portal.fiocruz.br/",
+      "source_name": "Fiocruz/ENSP - Especialização EaD 2027",
+      "location": "Rio de Janeiro, RJ (EaD)",
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "tags": [
+        "educacao",
+        "especializacao",
+        "ead",
+        "fiocruz",
+        "gratuito"
+      ],
+      "social_label": "EDUCACAO",
+      "social_keyword": "ESPECIALIZAÇÃO EAD",
+      "social_subtitle": "Fiocruz · até 15/01",
+      "kw": [
+        "especialização",
+        "ead",
+        "fiocruz",
+        "violência contra a mulher"
+      ],
+      "nivel": [
+        "Ensino Superior"
+      ],
+      "mod": [
+        "EaD"
+      ],
+      "is_free": true,
+      "country": "Brasil",
+      "status": "open",
+      "published_date": "2026-12-02",
+      "first_seen_date": "2026-12-02",
+      "last_seen_date": "2026-12-02",
+      "created_at": "2026-12-02T02:23:50-03:00",
+      "updated_at": "2026-12-02T02:23:50-03:00",
+      "verified_at": "2026-12-02T02:23:50-03:00",
+      "reliability_level": "B"
+    },
     {
       "id": "trabalho-uscs-sao-caetano-do-sul-sp-concurso-02-2026",
       "category": "trabalho",
@@ -37,7 +351,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -81,7 +395,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -123,7 +437,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -168,7 +482,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -212,7 +526,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -254,7 +568,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -296,7 +610,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -340,7 +654,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -384,7 +698,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -426,7 +740,7 @@
       "status": "open",
       "published_date": "2026-12-01",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-12-01T15:05:39-03:00",
       "updated_at": "2026-12-01T15:05:39-03:00",
       "verified_at": "2026-12-01T15:05:39-03:00",
@@ -470,7 +784,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -514,7 +828,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -559,7 +873,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -606,7 +920,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -651,7 +965,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -696,7 +1010,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -740,7 +1054,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -785,52 +1099,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
-      "created_at": "2026-11-29T04:09:18-03:00",
-      "updated_at": "2026-11-29T04:09:18-03:00",
-      "verified_at": "2026-11-29T04:09:18-03:00",
-      "reliability_level": "B"
-    },
-    {
-      "id": "trabalho-ifrn-professor-substituto-ingles-2026",
-      "category": "trabalho",
-      "title": "IFRN abre vaga de professor substituto de Língua Inglesa em Caicó",
-      "short_description": "Edital 67/2026 do campus Caicó do IFRN para professor substituto de Língua Inglesa, com inscrição pelo edital publicado na página Trabalhe no IFRN.",
-      "deadline": "01/12/2026",
-      "deadline_date": "2026-12-01",
-      "official_link": "https://portal.ifrn.edu.br/campus/caico/processo-seletivos-trabalhe-no-ifrn/a/",
-      "source_name": "IFRN - Professor Substituto de Língua Inglesa (Caicó)",
-      "location": "Caicó, RN (IFRN)",
-      "state": "RN",
-      "city": "Caicó",
-      "tags": [
-        "trabalho",
-        "professor-substituto",
-        "ingles",
-        "ifrn",
-        "docencia"
-      ],
-      "social_label": "TRABALHO",
-      "social_keyword": "PROFESSOR DE INGLÊS",
-      "social_subtitle": "IFRN · até 01/12",
-      "kw": [
-        "professor-substituto",
-        "ingles",
-        "ifrn",
-        "docencia"
-      ],
-      "nivel": [
-        "Superior"
-      ],
-      "mod": [
-        "Presencial"
-      ],
-      "is_free": false,
-      "country": "Brasil",
-      "status": "open",
-      "published_date": "2026-11-29",
-      "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -875,7 +1144,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -919,7 +1188,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -966,7 +1235,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1010,7 +1279,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T11:57:33-03:00",
       "updated_at": "2026-11-29T11:57:33-03:00",
       "verified_at": "2026-11-29T11:57:33-03:00",
@@ -1054,7 +1323,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T11:57:33-03:00",
       "updated_at": "2026-11-29T11:57:33-03:00",
       "verified_at": "2026-11-29T11:57:33-03:00",
@@ -1098,7 +1367,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1143,7 +1412,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1188,7 +1457,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1233,7 +1502,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1277,7 +1546,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1322,7 +1591,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1367,7 +1636,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T04:09:18-03:00",
       "updated_at": "2026-11-29T04:09:18-03:00",
       "verified_at": "2026-11-29T04:09:18-03:00",
@@ -1412,7 +1681,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T11:57:33-03:00",
       "updated_at": "2026-11-29T11:57:33-03:00",
       "verified_at": "2026-11-29T11:57:33-03:00",
@@ -1457,7 +1726,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T11:57:33-03:00",
       "updated_at": "2026-11-29T11:57:33-03:00",
       "verified_at": "2026-11-29T11:57:33-03:00",
@@ -1501,7 +1770,7 @@
       "status": "open",
       "published_date": "2026-11-29",
       "first_seen_date": "2026-11-29",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T11:57:33-03:00",
       "updated_at": "2026-11-29T11:57:33-03:00",
       "verified_at": "2026-11-29T11:57:33-03:00",
@@ -1548,7 +1817,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1594,7 +1863,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1640,7 +1909,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1687,7 +1956,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1733,7 +2002,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1779,7 +2048,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1824,7 +2093,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1870,7 +2139,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1916,7 +2185,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -1962,7 +2231,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -2008,7 +2277,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -2054,7 +2323,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -2102,7 +2371,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -2150,7 +2419,7 @@
       "reliability_level": "A",
       "published_date": "2026-11-28",
       "first_seen_date": "2026-11-28",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-29T00:46:32-03:00",
       "updated_at": "2026-11-29T00:46:32-03:00",
       "verified_at": "2026-11-29T00:46:32-03:00"
@@ -2196,7 +2465,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2244,7 +2513,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2290,7 +2559,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2336,7 +2605,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2382,7 +2651,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2428,7 +2697,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2476,7 +2745,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2522,7 +2791,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T17:42:46-03:00",
       "updated_at": "2026-11-27T17:42:46-03:00",
       "verified_at": "2026-11-27T17:42:46-03:00"
@@ -2561,7 +2830,7 @@
         "concurso"
       ],
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T09:15:16-03:00",
       "updated_at": "2026-11-27T09:15:16-03:00",
       "verified_at": "2026-11-27T09:15:16-03:00"
@@ -2606,7 +2875,7 @@
         "Ensino Médio"
       ],
       "first_seen_date": "2026-11-27",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-27T09:15:16-03:00",
       "updated_at": "2026-11-27T09:15:16-03:00",
       "verified_at": "2026-11-27T09:15:16-03:00"
@@ -2648,7 +2917,7 @@
         "Extensão"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2689,7 +2958,7 @@
         "Graduação"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2731,7 +3000,7 @@
         "Pós-graduação"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2777,7 +3046,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2822,7 +3091,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2867,7 +3136,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2909,7 +3178,7 @@
         "Extensão"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2951,7 +3220,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -2994,7 +3263,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -3035,7 +3304,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -3076,7 +3345,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -3118,7 +3387,7 @@
         "Pós-graduação"
       ],
       "first_seen_date": "2026-11-26",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-26T23:50:59-03:00",
       "updated_at": "2026-11-26T23:50:59-03:00",
       "verified_at": "2026-11-26T23:50:59-03:00"
@@ -3160,7 +3429,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3202,7 +3471,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3247,7 +3516,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3292,7 +3561,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3330,7 +3599,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3375,7 +3644,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3413,7 +3682,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3451,7 +3720,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3489,7 +3758,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-25",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-25T23:38:58-03:00",
       "updated_at": "2026-11-25T23:38:58-03:00",
       "verified_at": "2026-11-25T23:38:58-03:00"
@@ -3531,7 +3800,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3578,7 +3847,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3625,7 +3894,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3663,7 +3932,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3708,7 +3977,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3746,7 +4015,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3788,7 +4057,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-23",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-23T18:00:24-03:00",
       "updated_at": "2026-11-23T18:00:24-03:00",
       "verified_at": "2026-11-23T18:00:24-03:00"
@@ -3833,53 +4102,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
-      "created_at": "2026-11-22T20:18:10-03:00",
-      "updated_at": "2026-11-22T20:18:10-03:00",
-      "verified_at": "2026-11-22T20:18:10-03:00"
-    },
-    {
-      "id": "educacao-usp-esalq-minicurso-ia-educacao-2026",
-      "category": "educacao",
-      "title": "USP/Esalq abre minicurso gratuito de IA na Educação",
-      "short_description": "O MBA USP/Esalq recebe até 1º/12/2026 inscrições para o minicurso gratuito e online IA na Educação: o que professores e gestores precisam saber para usar, avaliar e decidir. A aula ao vivo acontece em 1º/12/2026, das 19h às 22h, com certificado USP/Esalq para quem participar e for aprovado; as vagas são preenchidas por ordem de inscrição.",
-      "deadline": "01/12/2026",
-      "deadline_date": "2026-12-01",
-      "official_link": "https://mbauspesalq.com/minicursos/ia-na-educacao-o-que-professores-e-gestores-precisam-saber-para-usar-avaliar-e-decidir",
-      "source_name": "USP/Esalq - Minicurso IA na Educação",
-      "location": "Piracicaba, SP (online)",
-      "state": "SP",
-      "city": "Piracicaba",
-      "tags": [
-        "educacao",
-        "curso",
-        "inteligencia-artificial",
-        "professores",
-        "gratuito"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-21",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "USP",
-      "social_subtitle": "Minicurso gratuito de IA",
-      "kw": [
-        "oportunidade",
-        "curso",
-        "gratuito",
-        "inscricoes"
-      ],
-      "nivel": [
-        "Livre"
-      ],
-      "mod": [
-        "Online"
-      ],
-      "is_free": true,
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -3922,94 +4145,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
-      "created_at": "2026-11-22T20:18:10-03:00",
-      "updated_at": "2026-11-22T20:18:10-03:00",
-      "verified_at": "2026-11-22T20:18:10-03:00"
-    },
-    {
-      "id": "educacao-uft-726-vagas-graduacao-2027-1",
-      "category": "educacao",
-      "title": "UFT abre 726 vagas em graduação pela nota do Exato 2027",
-      "short_description": "A UFT publicou o edital do Processo Seletivo 2027/1 por nota do Exato e oferece 726 vagas em 38 cursos presenciais nos câmpus de Arraias, Gurupi, Miracema, Palmas e Porto Nacional. As inscrições ficam abertas das 10h de 23/11/2026 até as 20h de 1º/12/2026, pelo Sistema de Ingresso na Graduação (Sigrad).",
-      "deadline": "01/12/2026",
-      "deadline_date": "2026-12-01",
-      "official_link": "https://www.uft.edu.br/noticias/uft-lanca-edital-e-oferta-726-vagas-para-cursos-de-graduacao-com-ingresso-no-primeiro-semestre-de-2027",
-      "source_name": "UFT - Copese, Processo Seletivo Exato 2027/1",
-      "location": "Palmas, TO (5 câmpus)",
-      "state": "TO",
-      "city": "Palmas",
-      "tags": [
-        "educacao",
-        "graduacao",
-        "exato",
-        "vagas",
-        "2027"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-21",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "UFT",
-      "social_subtitle": "726 vagas em 38 cursos",
-      "kw": [
-        "oportunidade",
-        "vagas",
-        "inscricoes"
-      ],
-      "nivel": [
-        "Graduação"
-      ],
-      "mod": [
-        "Presencial"
-      ],
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
-      "created_at": "2026-11-22T20:18:10-03:00",
-      "updated_at": "2026-11-22T20:18:10-03:00",
-      "verified_at": "2026-11-22T20:18:10-03:00"
-    },
-    {
-      "id": "educacao-ufpr-especializacao-engenharia-seguranca-trabalho-2027",
-      "category": "educacao",
-      "title": "UFPR abre especialização híbrida em Engenharia de Segurança do Trabalho",
-      "short_description": "A UFPR está com inscrições até 1º/12/2026 na especialização em Engenharia de Segurança do Trabalho, oferecida na modalidade híbrida, com encontros presenciais em Curitiba e atividades a distância. A seleção é para ingresso em 2027.",
-      "deadline": "01/12/2026",
-      "deadline_date": "2026-12-01",
-      "official_link": "https://ufpr.br/especializacao-em-engenharia-de-seguranca-do-trabalho-da-ufpr-inscricoes-ate-1-12/",
-      "source_name": "UFPR - Especialização em Engenharia de Segurança do Trabalho",
-      "location": "Curitiba, PR",
-      "state": "PR",
-      "city": "Curitiba",
-      "tags": [
-        "educacao",
-        "especializacao",
-        "engenharia",
-        "seguranca-trabalho"
-      ],
-      "country": "Brasil",
-      "status": "open",
-      "source_type": "primary",
-      "reliability_level": "A",
-      "published_date": "2026-11-21",
-      "social_label": "EDUCAÇÃO",
-      "social_keyword": "UFPR",
-      "social_subtitle": "Inscrições até 1º de dezembro",
-      "kw": [
-        "oportunidade",
-        "inscricoes",
-        "pos-graduacao"
-      ],
-      "nivel": [
-        "Pós-graduação"
-      ],
-      "mod": [
-        "Híbrido"
-      ],
-      "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4054,7 +4190,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4097,7 +4233,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4142,7 +4278,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4187,7 +4323,7 @@
       ],
       "is_free": false,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4226,7 +4362,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4265,7 +4401,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4311,7 +4447,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4357,7 +4493,7 @@
       ],
       "is_free": true,
       "first_seen_date": "2026-11-21",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-22T20:18:10-03:00",
       "updated_at": "2026-11-22T20:18:10-03:00",
       "verified_at": "2026-11-22T20:18:10-03:00"
@@ -4395,7 +4531,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -4432,7 +4568,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -4476,7 +4612,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -4520,7 +4656,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -4564,7 +4700,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -4607,7 +4743,7 @@
         "Presencial"
       ],
       "first_seen_date": "2026-11-19",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00"
@@ -4650,7 +4786,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4693,7 +4829,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4733,7 +4869,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4773,7 +4909,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4819,7 +4955,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4862,7 +4998,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4910,7 +5046,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4947,7 +5083,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -4990,7 +5126,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -5028,7 +5164,7 @@
         "inscricoes"
       ],
       "first_seen_date": "2026-11-18",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T00:12:44-03:00",
       "updated_at": "2026-11-19T00:12:44-03:00",
       "verified_at": "2026-11-19T00:12:44-03:00"
@@ -5072,7 +5208,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -5116,7 +5252,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -5164,7 +5300,7 @@
         "rua"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T15:33:49-03:00",
       "updated_at": "2026-11-17T15:33:49-03:00",
       "verified_at": "2026-11-17T15:33:49-03:00"
@@ -5210,7 +5346,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -5254,7 +5390,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -5298,7 +5434,7 @@
         "inscricao"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T16:36:03-03:00",
       "updated_at": "2026-11-17T16:36:03-03:00",
       "verified_at": "2026-11-17T16:36:03-03:00"
@@ -5338,7 +5474,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T11:33:15-03:00",
       "updated_at": "2026-11-17T11:33:15-03:00",
       "verified_at": "2026-11-17T11:33:15-03:00"
@@ -5386,7 +5522,7 @@
         "prova"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T15:33:49-03:00",
       "updated_at": "2026-11-17T15:33:49-03:00",
       "verified_at": "2026-11-17T15:33:49-03:00"
@@ -5434,7 +5570,7 @@
         "6km"
       ],
       "first_seen_date": "2026-11-17",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-17T15:33:49-03:00",
       "updated_at": "2026-11-17T15:33:49-03:00",
       "verified_at": "2026-11-17T15:33:49-03:00"
@@ -5476,7 +5612,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5520,7 +5656,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5557,7 +5693,7 @@
         "gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5601,7 +5737,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5642,7 +5778,7 @@
         "Processo seletivo"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5683,7 +5819,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-13",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-13T19:50:19-03:00",
       "updated_at": "2026-11-13T19:50:19-03:00",
       "verified_at": "2026-11-13T19:50:19-03:00"
@@ -5722,7 +5858,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-11T03:43:19-03:00",
       "updated_at": "2026-11-11T03:43:19-03:00",
       "verified_at": "2026-11-11T03:43:19-03:00"
@@ -5761,7 +5897,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-11",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-11T03:43:19-03:00",
       "updated_at": "2026-11-11T03:43:19-03:00",
       "verified_at": "2026-11-11T03:43:19-03:00"
@@ -5802,7 +5938,7 @@
         "Processo seletivo"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-12T13:09:33-03:00",
       "updated_at": "2026-11-12T13:09:33-03:00",
       "verified_at": "2026-11-12T13:09:33-03:00"
@@ -5843,7 +5979,7 @@
         "Estágio"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-06T13:47:29-03:00",
       "updated_at": "2026-11-06T13:47:29-03:00",
       "verified_at": "2026-11-06T13:47:29-03:00"
@@ -5885,7 +6021,7 @@
         "Jurídica"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-06T13:47:29-03:00",
       "updated_at": "2026-11-06T13:47:29-03:00",
       "verified_at": "2026-11-06T13:47:29-03:00"
@@ -5924,7 +6060,7 @@
         "Concurso público"
       ],
       "first_seen_date": "2026-11-06",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-06T13:47:29-03:00",
       "updated_at": "2026-11-06T13:47:29-03:00",
       "verified_at": "2026-11-06T13:47:29-03:00"
@@ -5969,7 +6105,7 @@
         "Gratuito"
       ],
       "first_seen_date": "2026-11-05",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-19T19:46:08-03:00",
       "updated_at": "2026-11-19T19:46:08-03:00",
       "verified_at": "2026-11-19T19:46:08-03:00",
@@ -6005,7 +6141,7 @@
       "social_keyword": "CONQUISTA",
       "social_subtitle": "80 vagas gratuitas · BA",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T12:21:36-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -6051,7 +6187,7 @@
       "social_keyword": "UFMS",
       "social_subtitle": "10 mil vagas online · MS",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T12:21:36-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -6096,7 +6232,7 @@
       "social_keyword": "TJSP",
       "social_subtitle": "132 vagas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6138,7 +6274,7 @@
       "social_keyword": "SUZANO",
       "social_subtitle": "303 vagas de futsal · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T12:21:36-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -6181,7 +6317,7 @@
       "social_keyword": "SETEC",
       "social_subtitle": "39 vagas · Campinas/SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6219,7 +6355,7 @@
       "social_keyword": "SANTA LUZIA",
       "social_subtitle": "Concurso público · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6257,7 +6393,7 @@
       "social_keyword": "PARAGUAÇU",
       "social_subtitle": "Concurso público · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6297,7 +6433,7 @@
       "social_keyword": "PORTO ALEGRE",
       "social_subtitle": "Esporte gratuito · 6 a 17 anos",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T16:26:22-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6342,7 +6478,7 @@
       "social_keyword": "PC-PE",
       "social_subtitle": "1.315 vagas · PE",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6384,7 +6520,7 @@
       "social_keyword": "PMMG",
       "social_subtitle": "90 vagas de oficial · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6427,7 +6563,7 @@
       "social_keyword": "REDES CORDIAIS",
       "social_subtitle": "5 mil vagas gratuitas · online",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6473,7 +6609,7 @@
       "social_keyword": "IFRJ",
       "social_subtitle": "Curso gratuito EaD · RJ",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T12:21:36-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T12:21:36-03:00",
@@ -6518,7 +6654,7 @@
       "social_keyword": "GIL ALVES",
       "social_subtitle": "183 vagas · MG",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6559,7 +6695,7 @@
       "social_keyword": "GUARAREMA",
       "social_subtitle": "Aulas gratuitas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T02:47:49-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T02:47:49-03:00",
@@ -6571,52 +6707,6 @@
       ],
       "formato": [
         "Aulas e projeto social"
-      ]
-    },
-    {
-      "id": "cultura-goias-audiovisual-30-milhoes",
-      "category": "cultura",
-      "title": "Goiás abre editais de R$ 30 milhões para o audiovisual",
-      "short_description": "A Secretaria de Estado da Cultura de Goiás (Secult Goiás) abriu dois editais do Fundo Setorial do Audiovisual (FSA) que somam R$ 30 milhões: R$ 29 milhões para produção de longas-metragens e obras seriadas para TV e VOD e R$ 1 milhão para comercialização de longas independentes em salas de cinema. Serão 22 projetos selecionados, com investimentos de R$ 250 mil a R$ 4 milhões, e no mínimo 50% dos recursos para projetos com mulheres ou pessoas trans na roteiro, direção ou produção. Inscrições até 01/12/2026, às 18h, pelo Sistema Baru 2.0.",
-      "deadline": "01/12/2026",
-      "deadline_date": "2026-12-01",
-      "official_link": "https://goias.gov.br/cultura/governo-de-goias-abre-inscricoes-para-editais-que-destinam-r-30-milhoes-ao-audiovisual/",
-      "source_name": "Secretaria de Estado da Cultura de Goiás (Secult Goiás)",
-      "source_type": "primary",
-      "location": "Goiás",
-      "country": "Brasil",
-      "state": "GO",
-      "city": null,
-      "is_free": true,
-      "tags": [
-        "cultura",
-        "edital",
-        "audiovisual",
-        "fsa"
-      ],
-      "status": "open",
-      "reliability_level": "A",
-      "published_date": "2026-11-02",
-      "social_label": "CULTURA",
-      "social_keyword": "GOIÁS",
-      "social_subtitle": "R$ 30 milhões · audiovisual",
-      "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
-      "created_at": "2026-11-02T16:26:22-03:00",
-      "updated_at": "2026-11-02T16:26:22-03:00",
-      "verified_at": "2026-11-02T16:26:22-03:00",
-      "kw": [
-        "evento",
-        "atividade",
-        "edital",
-        "inscricoes",
-        "gratuito"
-      ],
-      "ling": [
-        "Audiovisual"
-      ],
-      "tipoEdital": [
-        "Edital"
       ]
     },
     {
@@ -6647,7 +6737,7 @@
       "social_keyword": "NEUROEDUCAÇÃO",
       "social_subtitle": "5 mil vagas gratuitas · online",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6693,7 +6783,7 @@
       "social_keyword": "FATECS",
       "social_subtitle": "Graduações gratuitas · SP",
       "first_seen_date": "2026-11-02",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "created_at": "2026-11-02T16:26:22-03:00",
       "updated_at": "2026-11-02T17:34:27-03:00",
       "verified_at": "2026-11-02T16:26:22-03:00",
@@ -6749,7 +6839,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "ESPORTES",
       "social_keyword": "VILA VELHA",
       "social_subtitle": "Núcleos esportivos gratuitos · ES",
@@ -6799,7 +6889,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "ESPORTES",
       "social_keyword": "HANDEBOL",
       "social_subtitle": "100 vagas gratuitas · São José dos Pinhais, PR",
@@ -6850,7 +6940,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "TRABALHO",
       "social_keyword": "JOVEM APRENDIZ",
       "social_subtitle": "Vagas em Salvador · BA",
@@ -6898,7 +6988,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "ESPORTES",
       "social_keyword": "PONTA GROSSA",
       "social_subtitle": "50 vagas gratuitas · PR",
@@ -6948,7 +7038,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "CULTURA",
       "social_keyword": "BIBLIOTECAS",
       "social_subtitle": "Pontos de Cultura · Nacional",
@@ -7002,7 +7092,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "ESPORTES",
       "social_keyword": "MARICÁ",
       "social_subtitle": "Judô, capoeira e samba raiz · RJ",
@@ -7052,7 +7142,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "EDUCAÇÃO",
       "social_keyword": "IFRS",
       "social_subtitle": "200+ cursos online gratuitos",
@@ -7106,7 +7196,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "CULTURA",
       "social_keyword": "FUNARTE",
       "social_subtitle": "Espaços culturais gratuitos",
@@ -7158,7 +7248,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "ESPORTES",
       "social_keyword": "CUIABÁ",
       "social_subtitle": "2,6 mil vagas gratuitas · MT",
@@ -7208,7 +7298,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "ESPORTES",
       "social_keyword": "CARIACICA",
       "social_subtitle": "Vagas esportivas gratuitas · ES",
@@ -7259,7 +7349,7 @@
       "notes": null,
       "published_date": "2026-08-16",
       "first_seen_date": "2026-08-16",
-      "last_seen_date": "2026-12-01",
+      "last_seen_date": "2026-12-02",
       "social_label": "TRABALHO",
       "social_keyword": "CIEE",
       "social_subtitle": "Estágio e Jovem Aprendiz",
@@ -7277,10 +7367,10 @@
   ],
   "version": "1.2.0",
   "last_updated": "2026-08-16T20:59:30-03:00",
-  "total": 165,
+  "total": 167,
   "counts": {
-    "cultura": 18,
-    "educacao": 77,
+    "cultura": 17,
+    "educacao": 80,
     "esportes": 26,
     "trabalho": 44
   }
